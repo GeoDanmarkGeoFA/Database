@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_brandhane\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_brandhane\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_brandhane\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_brandhane\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_brandhane\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_brandhane\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_brandhane\/workflow-items"
     }
 }

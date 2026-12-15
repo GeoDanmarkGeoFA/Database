@@ -1041,58 +1041,6 @@
             "check": "bredde >= 0.01::double precision AND bredde <= 9.99::double precision"
         },
         {
-            "name": "t_6802_parl_pkt_diameter_ck",
-            "constraint": "check",
-            "check": "diameter >= 0.01::double precision AND diameter <= 99.99::double precision"
-        },
-        {
-            "name": "t_6802_parl_pkt_etabl_pleje_udloeb_ck",
-            "constraint": "check",
-            "check": "etabl_pleje_udloeb >= '2007-01-01'::date AND etabl_pleje_udloeb <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6802_parl_pkt_froeaar_ck",
-            "constraint": "check",
-            "check": "froeaar >= '1600-01-01'::date AND froeaar <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6802_parl_pkt_hoejde_ck",
-            "constraint": "check",
-            "check": "hoejde >= 0.01::double precision AND hoejde <= 9.99::double precision"
-        },
-        {
-            "name": "t_6802_parl_pkt_klip_flade_ck",
-            "constraint": "check",
-            "check": "klip_flade >= 0.01::double precision AND klip_flade <= 99999.99::double precision"
-        },
-        {
-            "name": "t_6802_parl_pkt_laengde_ck",
-            "constraint": "check",
-            "check": "laengde >= 0.01::double precision AND laengde <= 99999.99::double precision"
-        },
-        {
-            "name": "t_6802_parl_pkt_omkreds_ck",
-            "constraint": "check",
-            "check": "omkreds >= 0.01::double precision AND omkreds <= 99.99::double precision"
-        },
-        {
-            "name": "t_6802_parl_pkt_tilstand_dato_ck",
-            "constraint": "check",
-            "check": "tilstand_dato >= '1600-01-01'::date AND tilstand_dato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6802_parl_pkt_udskiftningsaar_ck",
-            "constraint": "check",
-            "check": "udskiftningsdato >= '2007-01-01'::date AND udskiftningsdato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6802_parl_pkt_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6802_parl_pkt_d_6802_bevaringsvaerdig_fk",
             "constraint": "foreign",
             "columns": [
@@ -1192,6 +1140,21 @@
             ]
         },
         {
+            "name": "t_6802_parl_pkt_diameter_ck",
+            "constraint": "check",
+            "check": "diameter >= 0.01::double precision AND diameter <= 99.99::double precision"
+        },
+        {
+            "name": "t_6802_parl_pkt_etabl_pleje_udloeb_ck",
+            "constraint": "check",
+            "check": "etabl_pleje_udloeb >= '2007-01-01'::date AND etabl_pleje_udloeb <= '2999-12-31'::date"
+        },
+        {
+            "name": "t_6802_parl_pkt_froeaar_ck",
+            "constraint": "check",
+            "check": "froeaar >= '1600-01-01'::date AND froeaar <= '2999-12-31'::date"
+        },
+        {
             "name": "t_6802_parl_pkt_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -1201,8 +1164,47 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6802_parl_pkt_hoejde_ck",
+            "constraint": "check",
+            "check": "hoejde >= 0.01::double precision AND hoejde <= 9.99::double precision"
+        },
+        {
+            "name": "t_6802_parl_pkt_klip_flade_ck",
+            "constraint": "check",
+            "check": "klip_flade >= 0.01::double precision AND klip_flade <= 99999.99::double precision"
+        },
+        {
+            "name": "t_6802_parl_pkt_laengde_ck",
+            "constraint": "check",
+            "check": "laengde >= 0.01::double precision AND laengde <= 99999.99::double precision"
+        },
+        {
+            "name": "t_6802_parl_pkt_omkreds_ck",
+            "constraint": "check",
+            "check": "omkreds >= 0.01::double precision AND omkreds <= 99.99::double precision"
+        },
+        {
+            "name": "t_6802_parl_pkt_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6802_parl_pkt_tilstand_dato_ck",
+            "constraint": "check",
+            "check": "tilstand_dato >= '1600-01-01'::date AND tilstand_dato <= '2999-12-31'::date"
+        },
+        {
+            "name": "t_6802_parl_pkt_udskiftningsaar_ck",
+            "constraint": "check",
+            "check": "udskiftningsdato >= '2007-01-01'::date AND udskiftningsdato <= '2999-12-31'::date"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 43,
@@ -1262,6 +1264,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6802_parl_pkt_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6802_parl_pkt_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6802_parl_pkt_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6802_parl_pkt_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6802_parl_pkt_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6802_parl_pkt_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6802_parl_pkt_t\/workflow-items"
     }
 }

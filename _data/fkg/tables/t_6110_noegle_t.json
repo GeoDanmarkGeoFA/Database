@@ -301,13 +301,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6110_noegle_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6110_noegle_d_basis_ja_nej_fk",
             "constraint": "foreign",
             "columns": [
@@ -350,8 +343,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6110_noegle_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 12,
@@ -380,6 +382,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6110_noegle_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6110_noegle_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6110_noegle_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6110_noegle_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6110_noegle_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6110_noegle_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6110_noegle_t\/workflow-items"
     }
 }

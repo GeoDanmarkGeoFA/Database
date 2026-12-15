@@ -584,18 +584,6 @@
             "check": "bundkote >= 0.1 AND bundkote <= 999.99"
         },
         {
-            "name": "t_5018_fordelerbygvaerk_topkote_ck",
-            "constraint": "check",
-            "check": "topkote >= 0.1 AND topkote <= 999.99"
-        },
-        {
-            "name": "t_5018_fordelerbygvaerk_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5018_fordelerbygvaerk_d_basis_driftsstatus_fk",
             "constraint": "foreign",
             "columns": [
@@ -693,8 +681,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5018_fordelerbygvaerk_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5018_fordelerbygvaerk_topkote_ck",
+            "constraint": "check",
+            "check": "topkote >= 0.1 AND topkote <= 999.99"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 24,
@@ -735,6 +737,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5018_fordelerbygvaerk_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5018_fordelerbygvaerk_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5018_fordelerbygvaerk_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5018_fordelerbygvaerk_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5018_fordelerbygvaerk_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5018_fordelerbygvaerk_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5018_fordelerbygvaerk_t\/workflow-items"
     }
 }

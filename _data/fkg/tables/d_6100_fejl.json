@@ -1,0 +1,135 @@
+{
+    "name": "d_6100_fejl",
+    "columns": [
+        {
+            "name": "fejl_kode",
+            "type": "integer",
+            "comment": null,
+            "_num": 1,
+            "_typname": "int4",
+            "_is_array": false,
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": false,
+            "_is_unique": true,
+            "_is_primary": true,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": [
+                "btree"
+            ],
+            "_checks": null,
+            "_short_name": "fejl_kode"
+        },
+        {
+            "name": "fejl",
+            "type": "character varying(128)",
+            "comment": null,
+            "_num": 2,
+            "_typname": "varchar",
+            "_is_array": false,
+            "_character_maximum_length": 128,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 512,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": false,
+            "_is_unique": false,
+            "_is_primary": false,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": null,
+            "_checks": null,
+            "_short_name": null
+        },
+        {
+            "name": "aktiv",
+            "type": "integer",
+            "comment": null,
+            "_num": 3,
+            "_typname": "int4",
+            "_is_array": false,
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": false,
+            "_is_unique": false,
+            "_is_primary": false,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": null,
+            "_checks": null,
+            "_short_name": null
+        },
+        {
+            "name": "begrebsdefination",
+            "type": "character varying",
+            "comment": null,
+            "_num": 4,
+            "_typname": "varchar",
+            "_is_array": false,
+            "_character_maximum_length": -5,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1073741824,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": true,
+            "_is_unique": false,
+            "_is_primary": false,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": null,
+            "_checks": null,
+            "_short_name": null
+        }
+    ],
+    "comment": null,
+    "indices": [
+        {
+            "name": "d_6100_fejl_pk",
+            "method": "btree",
+            "unique": true,
+            "columns": [
+                "fejl_kode"
+            ]
+        }
+    ],
+    "constraints": [
+        {
+            "name": "d_6100_fejl_pk",
+            "constraint": "primary",
+            "columns": [
+                "fejl_kode"
+            ]
+        }
+    ],
+    "versioning": false,
+    "workflow": false,
+    "_type": "TABLE",
+    "_events": false,
+    "_column_count": 4,
+    "_columns": [
+        "fejl_kode",
+        "fejl",
+        "aktiv",
+        "begrebsdefination"
+    ],
+    "_geometry_columns": [],
+    "_links": {
+        "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_fejl\/columns",
+        "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_fejl\/indices",
+        "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_fejl\/constraints",
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_fejl\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_fejl\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_fejl\/workflow-items"
+    }
+}

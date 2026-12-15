@@ -651,33 +651,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5012_afloebsledning_haeldning_ck",
-            "constraint": "check",
-            "check": "haeldning >= 0.1 AND haeldning <= 999.99"
-        },
-        {
-            "name": "t_5012_afloebsledning_udvendig_bredde_ck",
-            "constraint": "check",
-            "check": "udvendig_bredde >= 0.1 AND udvendig_bredde <= 999999.99"
-        },
-        {
-            "name": "t_5012_afloebsledning_udvendig_diameter_ck",
-            "constraint": "check",
-            "check": "udvendig_diameter >= 0::numeric AND udvendig_diameter <= 999999.99"
-        },
-        {
-            "name": "t_5012_afloebsledning_udvendig_hoejde_ck",
-            "constraint": "check",
-            "check": "udvendig_hoejde >= 0::numeric AND udvendig_hoejde <= 999999.99"
-        },
-        {
-            "name": "t_5012_afloebsledning_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5012_afloebsledning_d_5012_tvaersnitsform_fk",
             "constraint": "foreign",
             "columns": [
@@ -786,8 +759,37 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5012_afloebsledning_haeldning_ck",
+            "constraint": "check",
+            "check": "haeldning >= 0.1 AND haeldning <= 999.99"
+        },
+        {
+            "name": "t_5012_afloebsledning_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5012_afloebsledning_udvendig_bredde_ck",
+            "constraint": "check",
+            "check": "udvendig_bredde >= 0.1 AND udvendig_bredde <= 999999.99"
+        },
+        {
+            "name": "t_5012_afloebsledning_udvendig_diameter_ck",
+            "constraint": "check",
+            "check": "udvendig_diameter >= 0::numeric AND udvendig_diameter <= 999999.99"
+        },
+        {
+            "name": "t_5012_afloebsledning_udvendig_hoejde_ck",
+            "constraint": "check",
+            "check": "udvendig_hoejde >= 0::numeric AND udvendig_hoejde <= 999999.99"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 27,
@@ -831,6 +833,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5012_afloebsledning_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5012_afloebsledning_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5012_afloebsledning_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5012_afloebsledning_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5012_afloebsledning_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5012_afloebsledning_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5012_afloebsledning_t\/workflow-items"
     }
 }

@@ -1,0 +1,135 @@
+{
+    "name": "d_6100_vandforsyning_type",
+    "columns": [
+        {
+            "name": "vandforsyning_type_kode",
+            "type": "integer",
+            "comment": null,
+            "_num": 1,
+            "_typname": "int4",
+            "_is_array": false,
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": false,
+            "_is_unique": true,
+            "_is_primary": true,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": [
+                "btree"
+            ],
+            "_checks": null,
+            "_short_name": "vandf_kode"
+        },
+        {
+            "name": "vandforsyning_type",
+            "type": "character varying(128)",
+            "comment": null,
+            "_num": 2,
+            "_typname": "varchar",
+            "_is_array": false,
+            "_character_maximum_length": 128,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 512,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": false,
+            "_is_unique": false,
+            "_is_primary": false,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": null,
+            "_checks": null,
+            "_short_name": null
+        },
+        {
+            "name": "aktiv",
+            "type": "integer",
+            "comment": null,
+            "_num": 3,
+            "_typname": "int4",
+            "_is_array": false,
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": false,
+            "_is_unique": false,
+            "_is_primary": false,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": null,
+            "_checks": null,
+            "_short_name": null
+        },
+        {
+            "name": "begrebsdefination",
+            "type": "character varying",
+            "comment": null,
+            "_num": 4,
+            "_typname": "varchar",
+            "_is_array": false,
+            "_character_maximum_length": -5,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1073741824,
+            "_reference": null,
+            "_restriction": null,
+            "is_nullable": true,
+            "_is_unique": false,
+            "_is_primary": false,
+            "default_value": null,
+            "identity_generation": null,
+            "_index_method": null,
+            "_checks": null,
+            "_short_name": null
+        }
+    ],
+    "comment": null,
+    "indices": [
+        {
+            "name": "d_6100_vandforsyning_type_pk",
+            "method": "btree",
+            "unique": true,
+            "columns": [
+                "vandforsyning_type_kode"
+            ]
+        }
+    ],
+    "constraints": [
+        {
+            "name": "d_6100_vandforsyning_type_pk",
+            "constraint": "primary",
+            "columns": [
+                "vandforsyning_type_kode"
+            ]
+        }
+    ],
+    "versioning": false,
+    "workflow": false,
+    "_type": "TABLE",
+    "_events": false,
+    "_column_count": 4,
+    "_columns": [
+        "vandforsyning_type_kode",
+        "vandforsyning_type",
+        "aktiv",
+        "begrebsdefination"
+    ],
+    "_geometry_columns": [],
+    "_links": {
+        "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_vandforsyning_type\/columns",
+        "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_vandforsyning_type\/indices",
+        "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_vandforsyning_type\/constraints",
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_vandforsyning_type\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_vandforsyning_type\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6100_vandforsyning_type\/workflow-items"
+    }
+}

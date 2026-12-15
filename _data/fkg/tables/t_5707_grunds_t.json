@@ -565,28 +565,6 @@
             "check": "bygningareal >= 1 AND bygningareal <= 99999"
         },
         {
-            "name": "t_5707_grunds_grundareal_ck",
-            "constraint": "check",
-            "check": "grundareal >= 1 AND grundareal <= 999999"
-        },
-        {
-            "name": "t_5707_grunds_mindste_pris_ck",
-            "constraint": "check",
-            "check": "mindste_pris >= 1 AND mindste_pris <= 99999999"
-        },
-        {
-            "name": "t_5707_grunds_pris_ck",
-            "constraint": "check",
-            "check": "pris >= 1 AND pris <= 99999999"
-        },
-        {
-            "name": "t_5707_grunds_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5707_grunds_d5707_grund_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -640,8 +618,32 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5707_grunds_grundareal_ck",
+            "constraint": "check",
+            "check": "grundareal >= 1 AND grundareal <= 999999"
+        },
+        {
+            "name": "t_5707_grunds_mindste_pris_ck",
+            "constraint": "check",
+            "check": "mindste_pris >= 1 AND mindste_pris <= 99999999"
+        },
+        {
+            "name": "t_5707_grunds_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5707_grunds_pris_ck",
+            "constraint": "check",
+            "check": "pris >= 1 AND pris <= 99999999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 23,
@@ -681,6 +683,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5707_grunds_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5707_grunds_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5707_grunds_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5707_grunds_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5707_grunds_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5707_grunds_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5707_grunds_t\/workflow-items"
     }
 }

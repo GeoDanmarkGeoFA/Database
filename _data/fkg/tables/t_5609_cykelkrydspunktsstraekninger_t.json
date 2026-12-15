@@ -218,13 +218,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5609_cykelknudepunktsstraek_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5609_cykelknudepunktsstraek_d_planstatus_fk",
             "constraint": "foreign",
             "columns": [
@@ -245,8 +238,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5609_cykelknudepunktsstraek_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 8,
@@ -271,6 +273,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5609_cykelkrydspunktsstraekninger_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5609_cykelkrydspunktsstraekninger_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5609_cykelkrydspunktsstraekninger_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5609_cykelkrydspunktsstraekninger_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5609_cykelkrydspunktsstraekninger_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5609_cykelkrydspunktsstraekninger_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5609_cykelkrydspunktsstraekninger_t\/workflow-items"
     }
 }

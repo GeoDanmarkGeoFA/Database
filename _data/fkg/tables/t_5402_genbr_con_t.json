@@ -233,18 +233,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5402_genbr_con_t_dato_ck",
-            "constraint": "check",
-            "check": "t_dato >= '1900-01-01'::date AND t_dato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_5402_genbr_con_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5402_genbr_con_d_5402_gc_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -265,8 +253,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5402_genbr_con_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5402_genbr_con_t_dato_ck",
+            "constraint": "check",
+            "check": "t_dato >= '1900-01-01'::date AND t_dato <= '2999-12-31'::date"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 9,
@@ -292,6 +294,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5402_genbr_con_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5402_genbr_con_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5402_genbr_con_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5402_genbr_con_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5402_genbr_con_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5402_genbr_con_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5402_genbr_con_t\/workflow-items"
     }
 }

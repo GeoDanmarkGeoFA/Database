@@ -946,14 +946,58 @@
     ],
     "constraints": [
         {
-            "name": "t_5602_p_zoner_p_pladser_cykel_aflaast_ck",
-            "constraint": "check",
-            "check": "p_pladser_cykel_aflaast >= 0 AND p_pladser_cykel_aflaast <= 9999"
+            "name": "t_5602_p_zoner_d_5602_p_tid_fk",
+            "constraint": "foreign",
+            "columns": [
+                "p_tid_kode"
+            ],
+            "referenced_table": "d_5602_p_tid",
+            "referenced_columns": [
+                "p_tid_kode"
+            ]
+        },
+        {
+            "name": "t_5602_p_zoner_d_5602_p_type_fk",
+            "constraint": "foreign",
+            "columns": [
+                "p_type_kode"
+            ],
+            "referenced_table": "d_5602_p_type",
+            "referenced_columns": [
+                "p_type_kode"
+            ]
+        },
+        {
+            "name": "t_5602_p_zoner_d_vejnavn_fk",
+            "constraint": "foreign",
+            "columns": [
+                "vejkode"
+            ],
+            "referenced_table": "d_vejnavn",
+            "referenced_columns": [
+                "vejkode"
+            ]
+        },
+        {
+            "name": "t_5602_p_zoner_generel_fk",
+            "constraint": "foreign",
+            "columns": [
+                "versions_id"
+            ],
+            "referenced_table": "generel",
+            "referenced_columns": [
+                "versions_id"
+            ]
         },
         {
             "name": "t_5602_p_zoner_p_plads_taxaholdeplads_ck",
             "constraint": "check",
             "check": "p_plads_taxaholdeplads >= 0 AND p_plads_taxaholdeplads <= 99"
+        },
+        {
+            "name": "t_5602_p_zoner_p_pladser_cykel_aflaast_ck",
+            "constraint": "check",
+            "check": "p_pladser_cykel_aflaast >= 0 AND p_pladser_cykel_aflaast <= 9999"
         },
         {
             "name": "t_5602_p_zoner_p_pladser_cykel_ck",
@@ -1011,58 +1055,9 @@
             "check": "p_pris_time >= 0.01::double precision AND p_pris_time <= 999.99::double precision"
         },
         {
-            "name": "t_5602_p_zonerp_pladser_cykel_overdaekket_ck",
-            "constraint": "check",
-            "check": "p_pladser_cykel_overdaekket >= 0 AND p_pladser_cykel_overdaekket <= 9999"
-        },
-        {
             "name": "t_5602_p_zoner_pk",
             "constraint": "primary",
             "columns": [
-                "versions_id"
-            ]
-        },
-        {
-            "name": "t_5602_p_zoner_d_5602_p_tid_fk",
-            "constraint": "foreign",
-            "columns": [
-                "p_tid_kode"
-            ],
-            "referenced_table": "d_5602_p_tid",
-            "referenced_columns": [
-                "p_tid_kode"
-            ]
-        },
-        {
-            "name": "t_5602_p_zoner_d_5602_p_type_fk",
-            "constraint": "foreign",
-            "columns": [
-                "p_type_kode"
-            ],
-            "referenced_table": "d_5602_p_type",
-            "referenced_columns": [
-                "p_type_kode"
-            ]
-        },
-        {
-            "name": "t_5602_p_zoner_d_vejnavn_fk",
-            "constraint": "foreign",
-            "columns": [
-                "vejkode"
-            ],
-            "referenced_table": "d_vejnavn",
-            "referenced_columns": [
-                "vejkode"
-            ]
-        },
-        {
-            "name": "t_5602_p_zoner_generel_fk",
-            "constraint": "foreign",
-            "columns": [
-                "versions_id"
-            ],
-            "referenced_table": "generel",
-            "referenced_columns": [
                 "versions_id"
             ]
         },
@@ -1076,8 +1071,15 @@
             "referenced_columns": [
                 "postnr"
             ]
+        },
+        {
+            "name": "t_5602_p_zonerp_pladser_cykel_overdaekket_ck",
+            "constraint": "check",
+            "check": "p_pladser_cykel_overdaekket >= 0 AND p_pladser_cykel_overdaekket <= 9999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 40,
@@ -1134,6 +1136,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5602_p_zoner_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5602_p_zoner_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5602_p_zoner_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5602_p_zoner_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5602_p_zoner_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5602_p_zoner_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5602_p_zoner_t\/workflow-items"
     }
 }

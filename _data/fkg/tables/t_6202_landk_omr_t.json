@@ -667,23 +667,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6202_landk_omr_dato_besigtig_ck",
-            "constraint": "check",
-            "check": "dato_besigtig >= '2006-12-31'::date AND dato_besigtig <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6202_landk_omr_rev_dato_ck",
-            "constraint": "check",
-            "check": "rev_dato >= '2006-12-31'::date AND rev_dato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6202_landk_omr_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6202_landk_omr_d_6202_kompleksitet_fk",
             "constraint": "foreign",
             "columns": [
@@ -772,6 +755,11 @@
             ]
         },
         {
+            "name": "t_6202_landk_omr_dato_besigtig_ck",
+            "constraint": "check",
+            "check": "dato_besigtig >= '2006-12-31'::date AND dato_besigtig <= '2999-12-31'::date"
+        },
+        {
             "name": "t_6202_landk_omr_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -781,8 +769,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6202_landk_omr_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6202_landk_omr_rev_dato_ck",
+            "constraint": "check",
+            "check": "rev_dato >= '2006-12-31'::date AND rev_dato <= '2999-12-31'::date"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 28,
@@ -827,6 +829,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6202_landk_omr_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6202_landk_omr_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6202_landk_omr_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6202_landk_omr_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6202_landk_omr_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6202_landk_omr_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6202_landk_omr_t\/workflow-items"
     }
 }

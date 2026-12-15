@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_5802_kategori\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_5802_kategori\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_5802_kategori\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_5802_kategori\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_5802_kategori\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_5802_kategori\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_5802_kategori\/workflow-items"
     }
 }

@@ -549,6 +549,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 18,
@@ -583,6 +585,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5610_cykelplanlaegning_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5610_cykelplanlaegning_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5610_cykelplanlaegning_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5610_cykelplanlaegning_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5610_cykelplanlaegning_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5610_cykelplanlaegning_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5610_cykelplanlaegning_t\/workflow-items"
     }
 }

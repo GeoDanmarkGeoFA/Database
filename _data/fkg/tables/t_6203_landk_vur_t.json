@@ -347,13 +347,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6203_landk_vur_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6203_landk_vur_d_6203_karakterstyrke_fk",
             "constraint": "foreign",
             "columns": [
@@ -407,8 +400,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6203_landk_vur_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 14,
@@ -439,6 +441,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6203_landk_vur_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6203_landk_vur_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6203_landk_vur_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6203_landk_vur_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6203_landk_vur_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6203_landk_vur_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6203_landk_vur_t\/workflow-items"
     }
 }

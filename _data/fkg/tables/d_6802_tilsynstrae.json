@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_tilsynstrae\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_tilsynstrae\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_tilsynstrae\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_tilsynstrae\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_tilsynstrae\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_tilsynstrae\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_tilsynstrae\/workflow-items"
     }
 }

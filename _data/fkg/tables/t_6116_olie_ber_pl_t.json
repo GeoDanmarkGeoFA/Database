@@ -237,18 +237,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6116_olie_ber_pl_prioritet_ck",
-            "constraint": "check",
-            "check": "prioritet >= 1 AND prioritet <= 9"
-        },
-        {
-            "name": "t_6116_olie_ber_pl_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6116_olie_ber_pl_d_6116_esi_klasse_fk",
             "constraint": "foreign",
             "columns": [
@@ -291,8 +279,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6116_olie_ber_pl_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6116_olie_ber_pl_prioritet_ck",
+            "constraint": "check",
+            "check": "prioritet >= 1 AND prioritet <= 9"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 9,
@@ -318,6 +320,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6116_olie_ber_pl_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6116_olie_ber_pl_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6116_olie_ber_pl_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6116_olie_ber_pl_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6116_olie_ber_pl_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6116_olie_ber_pl_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6116_olie_ber_pl_t\/workflow-items"
     }
 }

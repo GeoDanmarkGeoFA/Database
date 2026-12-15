@@ -211,18 +211,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5706_havn_are_havn_nr_ck",
-            "constraint": "check",
-            "check": "havn_nr >= 1 AND havn_nr <= 99999"
-        },
-        {
-            "name": "t_5706_havn_are_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5706_havn_are_d_5706_havn_type",
             "constraint": "foreign",
             "columns": [
@@ -243,8 +231,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5706_havn_are_havn_nr_ck",
+            "constraint": "check",
+            "check": "havn_nr >= 1 AND havn_nr <= 99999"
+        },
+        {
+            "name": "t_5706_havn_are_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 8,
@@ -269,6 +271,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5706_havn_are_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5706_havn_are_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5706_havn_are_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5706_havn_are_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5706_havn_are_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5706_havn_are_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5706_havn_are_t\/workflow-items"
     }
 }

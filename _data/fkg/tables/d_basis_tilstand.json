@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_tilstand\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_tilstand\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_tilstand\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_tilstand\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_tilstand\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_tilstand\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_tilstand\/workflow-items"
     }
 }

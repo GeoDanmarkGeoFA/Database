@@ -255,18 +255,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5712_plej_aeldr_dis_plej_distrikt_nr_ck",
-            "constraint": "check",
-            "check": "plej_distrikt_nr >= 1 AND plej_distrikt_nr <= 99999"
-        },
-        {
-            "name": "t_5712_plej_aeldr_dis_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5712_plej_aeldr_dis_d_5712_plej_distrikt_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -287,8 +275,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5712_plej_aeldr_dis_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5712_plej_aeldr_dis_plej_distrikt_nr_ck",
+            "constraint": "check",
+            "check": "plej_distrikt_nr >= 1 AND plej_distrikt_nr <= 99999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 10,
@@ -315,6 +317,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5712_plej_aeldr_dis_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5712_plej_aeldr_dis_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5712_plej_aeldr_dis_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5712_plej_aeldr_dis_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5712_plej_aeldr_dis_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5712_plej_aeldr_dis_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5712_plej_aeldr_dis_t\/workflow-items"
     }
 }

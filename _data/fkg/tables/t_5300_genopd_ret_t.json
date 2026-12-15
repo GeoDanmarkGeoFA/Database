@@ -236,13 +236,6 @@
             "check": "genoptaget >= '1800-01-01'::date AND genoptaget <= '2999-12-31'::date"
         },
         {
-            "name": "versions_id_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5300_genopd_ret_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -252,8 +245,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "versions_id_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 9,
@@ -279,6 +281,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5300_genopd_ret_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5300_genopd_ret_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5300_genopd_ret_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5300_genopd_ret_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5300_genopd_ret_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5300_genopd_ret_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5300_genopd_ret_t\/workflow-items"
     }
 }

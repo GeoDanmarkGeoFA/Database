@@ -327,23 +327,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5710_born_skole_dis_udd_delomr_nr_ck",
-            "constraint": "check",
-            "check": "udd_delomr_nr >= 1 AND udd_delomr_nr <= 999999"
-        },
-        {
-            "name": "t_5710_born_skole_dis_udd_hovedomr_nr_ck",
-            "constraint": "check",
-            "check": "udd_hovedomr_nr >= 100000 AND udd_hovedomr_nr <= 999999"
-        },
-        {
-            "name": "t_5710_born_skole_dis_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5710_born_skole_dis_d_5710_udd_distrikt_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -386,8 +369,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5710_born_skole_dis_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5710_born_skole_dis_udd_delomr_nr_ck",
+            "constraint": "check",
+            "check": "udd_delomr_nr >= 1 AND udd_delomr_nr <= 999999"
+        },
+        {
+            "name": "t_5710_born_skole_dis_udd_hovedomr_nr_ck",
+            "constraint": "check",
+            "check": "udd_hovedomr_nr >= 100000 AND udd_hovedomr_nr <= 999999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 13,
@@ -417,6 +419,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5710_born_skole_dis_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5710_born_skole_dis_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5710_born_skole_dis_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5710_born_skole_dis_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5710_born_skole_dis_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5710_born_skole_dis_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5710_born_skole_dis_t\/workflow-items"
     }
 }

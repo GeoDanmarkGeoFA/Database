@@ -407,23 +407,6 @@
             "check": "diameter_tommer >= 0.01::double precision AND diameter_tommer <= 3943.66::double precision"
         },
         {
-            "name": "t_5011_dybde_udloeb_ck",
-            "constraint": "check",
-            "check": "dybde_udloeb::double precision >= 0::double precision AND dybde_udloeb::double precision <= 200::double precision"
-        },
-        {
-            "name": "t_kote_udloeb_ck",
-            "constraint": "check",
-            "check": "kote_udloeb >= '-10.0'::numeric::double precision AND kote_udloeb <= 200.0::double precision"
-        },
-        {
-            "name": "t_5011_draenbroend_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5011_draenbroend_d_5011_broendtype_fk",
             "constraint": "foreign",
             "columns": [
@@ -466,8 +449,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5011_draenbroend_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5011_dybde_udloeb_ck",
+            "constraint": "check",
+            "check": "dybde_udloeb::double precision >= 0::double precision AND dybde_udloeb::double precision <= 200::double precision"
+        },
+        {
+            "name": "t_kote_udloeb_ck",
+            "constraint": "check",
+            "check": "kote_udloeb >= '-10.0'::numeric::double precision AND kote_udloeb <= 200.0::double precision"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 16,
@@ -500,6 +502,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5011_draenbroend_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5011_draenbroend_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5011_draenbroend_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5011_draenbroend_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5011_draenbroend_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5011_draenbroend_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5011_draenbroend_t\/workflow-items"
     }
 }

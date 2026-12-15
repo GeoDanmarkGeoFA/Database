@@ -264,18 +264,6 @@
             "check": "bredde >= 0.01::double precision AND bredde <= 999.99::double precision"
         },
         {
-            "name": "t_5605_vejbyggel_forskydning_ck",
-            "constraint": "check",
-            "check": "forskydning >= '-999.99'::numeric::double precision AND forskydning <= 999.99::double precision"
-        },
-        {
-            "name": "t_5605_vejbyggel_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5605_vejbyggel_d_5605_dekl_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -298,6 +286,11 @@
             ]
         },
         {
+            "name": "t_5605_vejbyggel_forskydning_ck",
+            "constraint": "check",
+            "check": "forskydning >= '-999.99'::numeric::double precision AND forskydning <= 999.99::double precision"
+        },
+        {
             "name": "t_5605_vejbyggel_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -307,8 +300,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5605_vejbyggel_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 10,
@@ -335,6 +337,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5605_vejbyggel_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5605_vejbyggel_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5605_vejbyggel_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5605_vejbyggel_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5605_vejbyggel_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5605_vejbyggel_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5605_vejbyggel_t\/workflow-items"
     }
 }

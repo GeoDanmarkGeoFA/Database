@@ -165,13 +165,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5701_lok_omr_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5701_lok_omr_d_5701_lokaludv_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -192,8 +185,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5701_lok_omr_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 6,
@@ -216,6 +218,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5701_lok_omr_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5701_lok_omr_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5701_lok_omr_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5701_lok_omr_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5701_lok_omr_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5701_lok_omr_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5701_lok_omr_t\/workflow-items"
     }
 }

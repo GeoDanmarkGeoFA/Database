@@ -570,28 +570,6 @@
             "check": "chr >= 0 AND chr <= 9999999"
         },
         {
-            "name": "t_5106_nat_pl_mobil_ck",
-            "constraint": "check",
-            "check": "mobil >= 10000000 AND mobil <= 99999999"
-        },
-        {
-            "name": "t_5106_nat_pl_omr_nr_ck",
-            "constraint": "check",
-            "check": "omr_nr >= 1 AND omr_nr <= 99999"
-        },
-        {
-            "name": "t_5106_nat_pl_telefon_ck",
-            "constraint": "check",
-            "check": "telefon >= 10000000 AND telefon <= 99999999"
-        },
-        {
-            "name": "t_5106_nat_pl_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5106_nat_pl_d_5106_faciliteter_fk",
             "constraint": "foreign",
             "columns": [
@@ -634,8 +612,32 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5106_nat_pl_mobil_ck",
+            "constraint": "check",
+            "check": "mobil >= 10000000 AND mobil <= 99999999"
+        },
+        {
+            "name": "t_5106_nat_pl_omr_nr_ck",
+            "constraint": "check",
+            "check": "omr_nr >= 1 AND omr_nr <= 99999"
+        },
+        {
+            "name": "t_5106_nat_pl_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5106_nat_pl_telefon_ck",
+            "constraint": "check",
+            "check": "telefon >= 10000000 AND telefon <= 99999999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 23,
@@ -675,6 +677,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5106_nat_pl_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5106_nat_pl_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5106_nat_pl_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5106_nat_pl_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5106_nat_pl_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5106_nat_pl_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5106_nat_pl_t\/workflow-items"
     }
 }

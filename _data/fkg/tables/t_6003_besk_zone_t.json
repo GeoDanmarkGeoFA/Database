@@ -396,18 +396,6 @@
             "check": "beskyt_zone >= 1 AND beskyt_zone <= 9999"
         },
         {
-            "name": "t_6003_besk_zone_tilladelse_ck",
-            "constraint": "check",
-            "check": "tilladelse >= 1 AND tilladelse <= 999999"
-        },
-        {
-            "name": "t_6003_besk_zone_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6003_besk_zone_d_6003_zone_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -439,8 +427,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6003_besk_zone_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6003_besk_zone_tilladelse_ck",
+            "constraint": "check",
+            "check": "tilladelse >= 1 AND tilladelse <= 999999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 16,
@@ -473,6 +475,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6003_besk_zone_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6003_besk_zone_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6003_besk_zone_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6003_besk_zone_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6003_besk_zone_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6003_besk_zone_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6003_besk_zone_t\/workflow-items"
     }
 }

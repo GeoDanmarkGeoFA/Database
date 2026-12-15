@@ -391,28 +391,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5035_projekt_rensegrad_ck",
-            "constraint": "check",
-            "check": "rensegrad >= 0::numeric AND rensegrad <= 999999.99"
-        },
-        {
-            "name": "t_5035_projekt_samlet_afloebskapacitet_ck",
-            "constraint": "check",
-            "check": "samlet_afloebskapacitet >= 0::numeric AND samlet_afloebskapacitet <= 9999.99"
-        },
-        {
-            "name": "t_5035_projekt_samlet_forsinkelses_volume_ck",
-            "constraint": "check",
-            "check": "samlet_forsinkelses_volume >= 0::numeric AND samlet_forsinkelses_volume <= 999999.99"
-        },
-        {
-            "name": "t_5035_projekt_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5035_projekt_d_5035_projekt_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -433,8 +411,32 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5035_projekt_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5035_projekt_rensegrad_ck",
+            "constraint": "check",
+            "check": "rensegrad >= 0::numeric AND rensegrad <= 999999.99"
+        },
+        {
+            "name": "t_5035_projekt_samlet_afloebskapacitet_ck",
+            "constraint": "check",
+            "check": "samlet_afloebskapacitet >= 0::numeric AND samlet_afloebskapacitet <= 9999.99"
+        },
+        {
+            "name": "t_5035_projekt_samlet_forsinkelses_volume_ck",
+            "constraint": "check",
+            "check": "samlet_forsinkelses_volume >= 0::numeric AND samlet_forsinkelses_volume <= 999999.99"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 16,
@@ -467,6 +469,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5035_projekt_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5035_projekt_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5035_projekt_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5035_projekt_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5035_projekt_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5035_projekt_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5035_projekt_t\/workflow-items"
     }
 }

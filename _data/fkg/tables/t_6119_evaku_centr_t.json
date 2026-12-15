@@ -401,28 +401,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6119_evaku_centr_evakucenter_ref_ck",
-            "constraint": "check",
-            "check": "evakucenter_ref >= 1 AND evakucenter_ref <= 99999"
-        },
-        {
-            "name": "t_6119_evaku_centr_sovepladser_ck",
-            "constraint": "check",
-            "check": "sovepladser >= 1 AND sovepladser <= 5000"
-        },
-        {
-            "name": "t_6119_evaku_centr_spisepladser_ck",
-            "constraint": "check",
-            "check": "spisepladser >= 1 AND spisepladser <= 5000"
-        },
-        {
-            "name": "t_6119_evaku_centr_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6119_evaku_centr_d_basis_funktionsstatus_fk",
             "constraint": "foreign",
             "columns": [
@@ -489,6 +467,11 @@
             ]
         },
         {
+            "name": "t_6119_evaku_centr_evakucenter_ref_ck",
+            "constraint": "check",
+            "check": "evakucenter_ref >= 1 AND evakucenter_ref <= 99999"
+        },
+        {
             "name": "t_6119_evaku_centr_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -498,8 +481,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6119_evaku_centr_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6119_evaku_centr_sovepladser_ck",
+            "constraint": "check",
+            "check": "sovepladser >= 1 AND sovepladser <= 5000"
+        },
+        {
+            "name": "t_6119_evaku_centr_spisepladser_ck",
+            "constraint": "check",
+            "check": "spisepladser >= 1 AND spisepladser <= 5000"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 16,
@@ -532,6 +534,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6119_evaku_centr_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6119_evaku_centr_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6119_evaku_centr_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6119_evaku_centr_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6119_evaku_centr_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6119_evaku_centr_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6119_evaku_centr_t\/workflow-items"
     }
 }

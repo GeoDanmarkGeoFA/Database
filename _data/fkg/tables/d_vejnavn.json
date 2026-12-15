@@ -166,6 +166,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 6,
@@ -182,6 +184,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_vejnavn\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_vejnavn\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_vejnavn\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_vejnavn\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_vejnavn\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_vejnavn\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_vejnavn\/workflow-items"
     }
 }

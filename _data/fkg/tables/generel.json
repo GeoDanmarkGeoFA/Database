@@ -352,13 +352,6 @@
     ],
     "constraints": [
         {
-            "name": "generel_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "generel_d_basis_ansvarlig_myndighed_fk",
             "constraint": "foreign",
             "columns": [
@@ -401,8 +394,17 @@
             "referenced_columns": [
                 "statuskode"
             ]
+        },
+        {
+            "name": "generel_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 12,
@@ -425,6 +427,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/generel\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/generel\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/generel\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/generel\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/generel\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/generel\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/generel\/workflow-items"
     }
 }

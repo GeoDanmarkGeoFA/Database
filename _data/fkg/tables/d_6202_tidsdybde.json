@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6202_tidsdybde\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6202_tidsdybde\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6202_tidsdybde\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6202_tidsdybde\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6202_tidsdybde\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6202_tidsdybde\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6202_tidsdybde\/workflow-items"
     }
 }

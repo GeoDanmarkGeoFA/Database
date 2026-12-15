@@ -169,23 +169,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5105_rig_fattig_natura_2000_ck",
-            "constraint": "check",
-            "check": "natura_2000 >= 1 AND natura_2000 <= 9999"
-        },
-        {
-            "name": "t_5105_rig_fattig_stedid_ck",
-            "constraint": "check",
-            "check": "stedid >= 100000 AND stedid <= 999999"
-        },
-        {
-            "name": "t_5105_rig_fattig_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5105_rig_fattig_d_5105_kaer_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -206,8 +189,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5105_rig_fattig_natura_2000_ck",
+            "constraint": "check",
+            "check": "natura_2000 >= 1 AND natura_2000 <= 9999"
+        },
+        {
+            "name": "t_5105_rig_fattig_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5105_rig_fattig_stedid_ck",
+            "constraint": "check",
+            "check": "stedid >= 100000 AND stedid <= 999999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 6,
@@ -230,6 +232,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5105_rig_fattig_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5105_rig_fattig_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5105_rig_fattig_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5105_rig_fattig_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5105_rig_fattig_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5105_rig_fattig_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5105_rig_fattig_t\/workflow-items"
     }
 }

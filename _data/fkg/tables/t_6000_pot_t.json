@@ -374,18 +374,6 @@
             "check": "aekvidistance >= 0.1::double precision AND aekvidistance <= 999.9::double precision"
         },
         {
-            "name": "t_6000_pot_kote_ck",
-            "constraint": "check",
-            "check": "kote >= '-999.99'::numeric::double precision AND kote <= 999.99::double precision"
-        },
-        {
-            "name": "t_6000_pot_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6000_pot_d_basis_kotesystem_fk",
             "constraint": "foreign",
             "columns": [
@@ -417,8 +405,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6000_pot_kote_ck",
+            "constraint": "check",
+            "check": "kote >= '-999.99'::numeric::double precision AND kote <= 999.99::double precision"
+        },
+        {
+            "name": "t_6000_pot_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 15,
@@ -450,6 +452,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6000_pot_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6000_pot_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6000_pot_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6000_pot_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6000_pot_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6000_pot_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6000_pot_t\/workflow-items"
     }
 }

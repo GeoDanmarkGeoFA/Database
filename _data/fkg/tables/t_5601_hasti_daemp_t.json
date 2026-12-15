@@ -345,13 +345,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5601_hasti_daemp_pk_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5601_hasti_daemp_d_5601_h_daemp_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -394,8 +387,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5601_hasti_daemp_pk_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 14,
@@ -426,6 +428,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5601_hasti_daemp_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5601_hasti_daemp_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5601_hasti_daemp_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5601_hasti_daemp_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5601_hasti_daemp_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5601_hasti_daemp_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5601_hasti_daemp_t\/workflow-items"
     }
 }

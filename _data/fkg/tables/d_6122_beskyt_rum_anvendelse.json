@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_beskyt_rum_anvendelse\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_beskyt_rum_anvendelse\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_beskyt_rum_anvendelse\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_beskyt_rum_anvendelse\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_beskyt_rum_anvendelse\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_beskyt_rum_anvendelse\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_beskyt_rum_anvendelse\/workflow-items"
     }
 }

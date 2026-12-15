@@ -331,23 +331,6 @@
             "check": "anlagt_aar >= 1800 AND anlagt_aar <= 2999"
         },
         {
-            "name": "t_5010_vandl_elm_saneret_aar_ck",
-            "constraint": "check",
-            "check": "anlagt_aar >= 1800 AND anlagt_aar <= 2999"
-        },
-        {
-            "name": "t_5010_vandl_elm_vstation_ck",
-            "constraint": "check",
-            "check": "vstation >= 0.0::double precision AND vstation <= 200000::double precision"
-        },
-        {
-            "name": "t_5010_vandl_elm_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5010_vandl_elm_d_5010_element_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -379,8 +362,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5010_vandl_elm_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5010_vandl_elm_saneret_aar_ck",
+            "constraint": "check",
+            "check": "anlagt_aar >= 1800 AND anlagt_aar <= 2999"
+        },
+        {
+            "name": "t_5010_vandl_elm_vstation_ck",
+            "constraint": "check",
+            "check": "vstation >= 0.0::double precision AND vstation <= 200000::double precision"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 13,
@@ -410,6 +412,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5010_vandl_elm_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5010_vandl_elm_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5010_vandl_elm_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5010_vandl_elm_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5010_vandl_elm_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5010_vandl_elm_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5010_vandl_elm_t\/workflow-items"
     }
 }

@@ -209,13 +209,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6006_grundv_opl_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6006_grundv_opl_d_basis_vandv_nr_fk",
             "constraint": "foreign",
             "columns": [
@@ -236,8 +229,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6006_grundv_opl_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 8,
@@ -262,6 +264,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6006_grundv_opl_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6006_grundv_opl_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6006_grundv_opl_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6006_grundv_opl_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6006_grundv_opl_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6006_grundv_opl_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6006_grundv_opl_t\/workflow-items"
     }
 }

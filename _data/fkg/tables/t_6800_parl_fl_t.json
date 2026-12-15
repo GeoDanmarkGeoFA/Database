@@ -894,58 +894,6 @@
             "check": "bredde >= 0.01::double precision AND bredde <= 9.99::double precision"
         },
         {
-            "name": "t_6800_parl_fl_diameter_ck",
-            "constraint": "check",
-            "check": "diameter >= 0.01::double precision AND diameter <= 99.99::double precision"
-        },
-        {
-            "name": "t_6800_parl_fl_etabl_pleje_udloeb_ck",
-            "constraint": "check",
-            "check": "etabl_pleje_udloeb >= '2007-01-01'::date AND etabl_pleje_udloeb <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6800_parl_fl_hoejde_ck",
-            "constraint": "check",
-            "check": "hoejde >= 0.01::double precision AND hoejde <= 9.99::double precision"
-        },
-        {
-            "name": "t_6800_parl_fl_klip_flade_ck",
-            "constraint": "check",
-            "check": "klip_flade >= 0.01::double precision AND klip_flade <= 99999.99::double precision"
-        },
-        {
-            "name": "t_6800_parl_fl_klip_sider_ck",
-            "constraint": "check",
-            "check": "klip_sider >= 0 AND klip_sider <= 2"
-        },
-        {
-            "name": "t_6800_parl_fl_laengde_ck",
-            "constraint": "check",
-            "check": "laengde >= 0.01::double precision AND laengde <= 99999.99::double precision"
-        },
-        {
-            "name": "t_6800_parl_fl_tilstand_dato_ck",
-            "constraint": "check",
-            "check": "tilstand_dato >= '1600-01-01'::date AND tilstand_dato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6800_parl_fl_udskiftningaar_ck",
-            "constraint": "check",
-            "check": "udskiftningaar >= '2007-01-01'::date AND udskiftningaar <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6800_parl_fl_udtyndaar_ck",
-            "constraint": "check",
-            "check": "udtyndaar >= '2007-01-01'::date AND udtyndaar <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_6800_parl_fl_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6800_parl_fl_d_6800_vedlhold_f_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -1001,6 +949,16 @@
             ]
         },
         {
+            "name": "t_6800_parl_fl_diameter_ck",
+            "constraint": "check",
+            "check": "diameter >= 0.01::double precision AND diameter <= 99.99::double precision"
+        },
+        {
+            "name": "t_6800_parl_fl_etabl_pleje_udloeb_ck",
+            "constraint": "check",
+            "check": "etabl_pleje_udloeb >= '2007-01-01'::date AND etabl_pleje_udloeb <= '2999-12-31'::date"
+        },
+        {
             "name": "t_6800_parl_fl_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -1010,8 +968,52 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6800_parl_fl_hoejde_ck",
+            "constraint": "check",
+            "check": "hoejde >= 0.01::double precision AND hoejde <= 9.99::double precision"
+        },
+        {
+            "name": "t_6800_parl_fl_klip_flade_ck",
+            "constraint": "check",
+            "check": "klip_flade >= 0.01::double precision AND klip_flade <= 99999.99::double precision"
+        },
+        {
+            "name": "t_6800_parl_fl_klip_sider_ck",
+            "constraint": "check",
+            "check": "klip_sider >= 0 AND klip_sider <= 2"
+        },
+        {
+            "name": "t_6800_parl_fl_laengde_ck",
+            "constraint": "check",
+            "check": "laengde >= 0.01::double precision AND laengde <= 99999.99::double precision"
+        },
+        {
+            "name": "t_6800_parl_fl_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6800_parl_fl_tilstand_dato_ck",
+            "constraint": "check",
+            "check": "tilstand_dato >= '1600-01-01'::date AND tilstand_dato <= '2999-12-31'::date"
+        },
+        {
+            "name": "t_6800_parl_fl_udskiftningaar_ck",
+            "constraint": "check",
+            "check": "udskiftningaar >= '2007-01-01'::date AND udskiftningaar <= '2999-12-31'::date"
+        },
+        {
+            "name": "t_6800_parl_fl_udtyndaar_ck",
+            "constraint": "check",
+            "check": "udtyndaar >= '2007-01-01'::date AND udtyndaar <= '2999-12-31'::date"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 37,
@@ -1065,6 +1067,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6800_parl_fl_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6800_parl_fl_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6800_parl_fl_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6800_parl_fl_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6800_parl_fl_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6800_parl_fl_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6800_parl_fl_t\/workflow-items"
     }
 }

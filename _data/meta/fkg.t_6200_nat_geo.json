@@ -1,5 +1,6 @@
 {
     "title": "Naturgeografi (6200)",
+    "abstract": null,
     "group": "Planl\u00e6gning",
     "sort_id": 300,
     "tags": [
@@ -31,6 +32,7 @@
         "max_zoom_level_table_click": "17",
         "geometrisk_konsistens_andre": "Ingen "
     },
+    "desc": null,
     "_uuid": "2d53b2c3-46ac-46b2-aeb9-b096034dc1fa",
     "_schema": "fkg",
     "_rel": "t_6200_nat_geo",
@@ -41,6 +43,14 @@
     "_geom_type": "MULTIPOLYGON",
     "_srid": 25832,
     "_authentication": "Write",
+    "_children": null,
+    "_versioning": false,
+    "_qgis": false,
+    "base_layer": false,
+    "not_queryable": false,
+    "skip_conflict": false,
+    "meta_url": null,
+    "legend_url": null,
     "fields": {
         "temakode": {
             "_type": "integer",
@@ -55,7 +65,20 @@
             "queryable": false,
             "sort_id": 10,
             "desc": "Feltet benyttes til at identificere datas\u00e6ttet via en kode. Temakoden er unik, og kan bruges bl.a. som identifikator i metadatabasen. Eksempel: 6400",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "temanavn": {
             "_type": "text",
@@ -70,7 +93,20 @@
             "queryable": false,
             "sort_id": 20,
             "desc": "Feltet benyttes til at overs\u00e6tte\/vise koden til tekst. Eksempel: Brandhane",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "objekt_id": {
             "_type": "uuid",
@@ -85,7 +121,20 @@
             "queryable": false,
             "sort_id": 30,
             "desc": "Entydigt ID for et objekt i et tema. Hvis objekter er opdaterede, har de historiske objekter samme Objekt_id som det g\u00e6ldende, men forskellige Versions_id\u2019er. Objekt_id\u2019en anvendes som generel reference til et objekt i et tema.  Eksempel: E6AB20EA-67E4-4C11-A051- B50A084788A3",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "versions_id": {
             "_type": "uuid",
@@ -100,7 +149,20 @@
             "queryable": false,
             "sort_id": 40,
             "desc": "Instansobjekt ID. Unikt objekt ID p\u00e5 tv\u00e6rs af datas\u00e6t og over tid. Mens et objekt bevarer samme Objekt_id fra f\u00f8dsel til d\u00f8d, vil Versions_id \u00e6ndres ved enhver opdatering af objektet. Eksempel: E6AB20EA-67E4-4C11-A051- B50A084788A3",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "systid_fra": {
             "_type": "timestamp with time zone",
@@ -115,7 +177,20 @@
             "queryable": false,
             "sort_id": 50,
             "desc": "Dato og tidspunkt for start af objektets systemm\u00e6ssige gyldighed. S\u00e6ttes af systemet ved oprettelse af nye objekter eller ved\u00e6ndringer, hvor der samtidig oprettes et historisk objekt. Dato og tidspunkt genereres af systemet ved indl\u00e6gning i databasen. Feltet beskriver systemgyldighed, og m\u00e5 ikke forveksles med forvaltningsm\u00e6ssig gyldighed. Eksempel: 2006-12-31T23:59:00.000+01:00",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "systid_til": {
             "_type": "timestamp with time zone",
@@ -130,7 +205,20 @@
             "queryable": false,
             "sort_id": 60,
             "desc": "Dato og tidspunkt for slut af objektets systemm\u00e6ssige gyldighed. S\u00e6ttes af systemet ved sletning af objekter, eller ved \u00e6ndringer, hvor der oprettes et historisk objekt. Dato og tidspunkt generes af systemet ved sletning eller \u00e6ndring i databasen.  Et g\u00e6ldende objekt har altid Systid_til = NULL. Feltet beskriver systemgyldighed og m\u00e5 ikke forveksles med forvaltningsm\u00e6ssig gyldighed. Eksempel: 2006-12-31T23:59:00.000+01:00",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "oprettet": {
             "_type": "timestamp with time zone",
@@ -145,7 +233,20 @@
             "queryable": false,
             "sort_id": 70,
             "desc": "Dato og tidspunkt for objektets systemm\u00e6ssige oprettelse svarer til f\u00f8rste Systid_fra registreret p\u00e5 et Objekt_id, hvorved oprettelsestidspunktet altid fremg\u00e5r, uanset hvor mange \u00e6ndringer et objekt har gennemg\u00e5et. Dato og tidspunkt genereres af systemet ved indl\u00e6gning i databasen. Eksempel: 2006-12-31T23:59:00.000+01:00",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "cvr_kode": {
             "_type": "integer",
@@ -242,6 +343,10 @@
                 {
                     "value": 17156616,
                     "alias": "Dansk e-Mobilitet"
+                },
+                {
+                    "value": 17579339,
+                    "alias": "VisitAarhus"
                 },
                 {
                     "value": 18282690,
@@ -720,6 +825,10 @@
                     "alias": "Spirii"
                 },
                 {
+                    "value": 41241985,
+                    "alias": "Geopark Vestjylland"
+                },
+                {
                     "value": 41333014,
                     "alias": "Mors\u00f8 Kommune"
                 },
@@ -742,6 +851,10 @@
                 {
                     "value": 43324942,
                     "alias": "Frie Fodspor ApS"
+                },
+                {
+                    "value": 43841343,
+                    "alias": "Torgius IT & Consulting ApS"
                 },
                 {
                     "value": 44023911,
@@ -850,7 +963,20 @@
                 "_value": "cvr_kode",
                 "_text": "cvr_navn",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "cvr_navn": {
             "_type": "character varying",
@@ -865,7 +991,20 @@
             "queryable": true,
             "sort_id": 90,
             "desc": "Feltet benyttes til at overs\u00e6tte\/vise koden til tekst. Eksempel: Silkeborg Kommune",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "kommunekode": {
             "_type": "integer",
@@ -880,7 +1019,20 @@
             "queryable": false,
             "sort_id": 100,
             "desc": "3-cifret kommunekode udfyldes via cvr_kode. Eksempel: 740",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "bruger_id": {
             "_type": "character varying",
@@ -895,7 +1047,20 @@
             "queryable": false,
             "sort_id": 110,
             "desc": "Brugeridentifikation fra det f\u00e6lles offentlige brugerstyringssystem. Registreres automatisk ved oprettelse eller opdatering af objekter. Der er tale om brugeridentifikation af den medarbejder, der via det f\u00e6lles offentlige brugerstyringssystem har f\u00e5et tildelt rettigheder til at redigere i data. Eksempel: Silkeborg1234",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "oprindkode": {
             "_type": "integer",
@@ -968,7 +1133,20 @@
                 "_value": "oprindkode",
                 "_text": "oprindelse",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "oprindelse": {
             "_type": "character varying",
@@ -983,7 +1161,20 @@
             "queryable": false,
             "sort_id": 130,
             "desc": "Feltet benyttes til at overs\u00e6tte\/vise koden til tekst. Eksempel: Ortofoto",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "statuskode": {
             "_type": "integer",
@@ -1024,7 +1215,20 @@
                 "_value": "statuskode",
                 "_text": "status",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "status": {
             "_type": "character varying",
@@ -1039,7 +1243,20 @@
             "queryable": false,
             "sort_id": 150,
             "desc": "Feltet benyttes til at overs\u00e6tte\/vise koden til tekst. Eksempel: G\u00e6ldende \/ Vedtaget",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "off_kode": {
             "_type": "integer",
@@ -1072,7 +1289,20 @@
                 "_value": "off_kode",
                 "_text": "offentlig",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "offentlig": {
             "_type": "character varying",
@@ -1087,7 +1317,20 @@
             "queryable": false,
             "sort_id": 170,
             "desc": "Feltet benyttes til at angive niveauet for tilg\u00e6ngelighed til objektet. Eksempel: Synlig for alle",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "noegle": {
             "_type": "character varying",
@@ -1102,7 +1345,20 @@
             "queryable": false,
             "sort_id": 180,
             "desc": "Fremmed n\u00f8gle til objektet i en anden databasetabel. Eksempel: 12853468A",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "note": {
             "_type": "character varying",
@@ -1117,7 +1373,20 @@
             "queryable": false,
             "sort_id": 185,
             "desc": "Frit bem\u00e6rkningsfelt. Eksempel: Smukfest plads nr. 2",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "data_oprindelse": {
             "_type": "character varying",
@@ -1132,7 +1401,20 @@
             "queryable": false,
             "sort_id": 187,
             "desc": "Kildeoplysning. Navn p\u00e5 virksomhed eller. lign. Som har  etableret data samt evt. dato\/\u00e5rstal",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "omraade_nr": {
             "_type": "integer",
@@ -1157,7 +1439,20 @@
                 "_value": "omraade_nr",
                 "_text": "omraade",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "omraade": {
             "_type": "character varying",
@@ -1172,7 +1467,20 @@
             "queryable": false,
             "sort_id": 190,
             "desc": "Unikt omr\u00e5denavn. Eksempel: Dal ved Bryrup",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "geologi_kode": {
             "_type": "integer",
@@ -1289,7 +1597,20 @@
                 "_value": "geologi_kode",
                 "_text": "geologi",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "geologi": {
             "_type": "character varying",
@@ -1304,7 +1625,20 @@
             "queryable": false,
             "sort_id": 193,
             "desc": "geomorforlogisk betegnelse i den naturgeografiske  klassifikations liste (s. 151 i Vejledning om landskabet i  kommuneplanl\u00e6gningen).. Eksempel: D D\u00f8dis",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "jordtype_kode": {
             "_type": "integer",
@@ -1369,7 +1703,20 @@
                 "_value": "jordtype_kode",
                 "_text": "jordtype",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "jordtype": {
             "_type": "character varying",
@@ -1384,7 +1731,20 @@
             "queryable": false,
             "sort_id": 200,
             "desc": "Listen refererer til GEUS jordartskort i 1:200 000 . Eksempel: F Mor\u00e6neler",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "terraen_kode": {
             "_type": "integer",
@@ -1441,7 +1801,20 @@
                 "_value": "terraen_kode",
                 "_text": "terraen",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "terraen": {
             "_type": "character varying",
@@ -1456,7 +1829,20 @@
             "queryable": false,
             "sort_id": 210,
             "desc": "Terr\u00e6nform. Eksempel: d Sm\u00e5bakket (d\u00f8disrelief)",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "kompleksitet_kode": {
             "_type": "integer",
@@ -1485,7 +1871,20 @@
                 "_value": "kompleksitet_kode",
                 "_text": "kompleksitet",
                 "_where": "aktiv=1"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "kompleksitet": {
             "_type": "character varying",
@@ -1500,7 +1899,20 @@
             "queryable": false,
             "sort_id": 220,
             "desc": "Anvendes kun hvor det er n\u00f8dvendigt, hvor jordbund  og\/eller terr\u00e6n er kompleks.. Eksempel: Moderat",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "vandelement": {
             "_type": "character varying",
@@ -1515,7 +1927,20 @@
             "queryable": false,
             "sort_id": 225,
             "desc": "Beskrivelse af vandelementer i omr\u00e5det  Eks. S\u00f8er, moser, vandl\u00f8b, mv. . Eksempel: I tilknytning til d\u00f8disomr\u00e5derne ses en stor koncentration af mindre s\u00f8er, vandhuller og moser mens Lemming \u00c5 sk\u00e6rer sig midt gennem regionen. ",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "farvandsomraade": {
             "_type": "character varying",
@@ -1530,7 +1955,20 @@
             "queryable": false,
             "sort_id": 230,
             "desc": "Anvendes kun hvor det er n\u00f8dvendigt ",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "strandbred": {
             "_type": "character varying",
@@ -1545,7 +1983,20 @@
             "queryable": false,
             "sort_id": 235,
             "desc": "Anvendes kun hvor det er n\u00f8dvendigt ",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "begrund_afgraensning": {
             "_type": "character varying",
@@ -1560,7 +2011,20 @@
             "queryable": false,
             "sort_id": 240,
             "desc": "Begrundelse for valg af naturgeografisk afgr\u00e6nsning ",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "omr_sammenhaeng": {
             "_type": "character varying",
@@ -1575,7 +2039,20 @@
             "queryable": false,
             "sort_id": 245,
             "desc": "Beskriv omr\u00e5dets sammenh\u00e6ng med tilgr\u00e6nsende omr\u00e5der  (Lokalitet) ",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "link1": {
             "_type": "character varying",
@@ -1590,7 +2067,20 @@
             "queryable": false,
             "sort_id": 250,
             "desc": "URL-link. Eksempel: http:\/\/www.link.dk\/123",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "link": {
             "_type": "character varying",
@@ -1605,7 +2095,20 @@
             "queryable": false,
             "sort_id": 290,
             "desc": "URL-link. Eksempel: http:\/\/www.link.dk\/123",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "geometri": {
             "_type": "geometry",
@@ -1620,7 +2123,20 @@
             "queryable": false,
             "sort_id": 300,
             "desc": "Geometrisk registrering af objekt \u2013 styres af database. Koordinatpr\u00e6cision defineret til 0,001 (millimeter). Et tema kan kun indeholde en geometritype (flade\/linje\/punkt).  Der er mulighed for multigeometrier. Eksempel: For et punkt: 543.210,999 6.123.456,111",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         }
     }
 }

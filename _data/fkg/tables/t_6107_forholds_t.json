@@ -716,28 +716,6 @@
             "check": "cvr_firma >= 10000000 AND cvr_firma <= 99999999"
         },
         {
-            "name": "t_6107_forholds_tlf_arbejde_ck",
-            "constraint": "check",
-            "check": "tlf_arbejde >= 10000000 AND tlf_arbejde <= 99999999"
-        },
-        {
-            "name": "t_6107_forholds_tlf_dag_ck",
-            "constraint": "check",
-            "check": "tlf_dag >= 10000000 AND tlf_dag <= 99999999"
-        },
-        {
-            "name": "t_6107_forholds_tlf_nat_ck",
-            "constraint": "check",
-            "check": "tlf_nat >= 10000000 AND tlf_nat <= 99999999"
-        },
-        {
-            "name": "t_6107_forholds_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6107_forholds_d_basis_ja_nej_aba_fk",
             "constraint": "foreign",
             "columns": [
@@ -813,8 +791,32 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6107_forholds_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6107_forholds_tlf_arbejde_ck",
+            "constraint": "check",
+            "check": "tlf_arbejde >= 10000000 AND tlf_arbejde <= 99999999"
+        },
+        {
+            "name": "t_6107_forholds_tlf_dag_ck",
+            "constraint": "check",
+            "check": "tlf_dag >= 10000000 AND tlf_dag <= 99999999"
+        },
+        {
+            "name": "t_6107_forholds_tlf_nat_ck",
+            "constraint": "check",
+            "check": "tlf_nat >= 10000000 AND tlf_nat <= 99999999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 30,
@@ -861,6 +863,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6107_forholds_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6107_forholds_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6107_forholds_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6107_forholds_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6107_forholds_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6107_forholds_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6107_forholds_t\/workflow-items"
     }
 }

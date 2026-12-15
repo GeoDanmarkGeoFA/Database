@@ -493,48 +493,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5003_diameter_mm_ck",
-            "constraint": "check",
-            "check": "diameter_mm::double precision >= 1::double precision AND diameter_mm::double precision <= 999::double precision"
-        },
-        {
-            "name": "t_5003_diameter_tommer_ck",
-            "constraint": "check",
-            "check": "diameter_tommer >= 0.01::double precision AND diameter_tommer <= 39.99::double precision"
-        },
-        {
-            "name": "t_5003_fald_promille_ck",
-            "constraint": "check",
-            "check": "fald_promille >= 0.0::double precision AND fald_promille <= 1000.0::double precision"
-        },
-        {
-            "name": "t_5003_slut_dybde_ck",
-            "constraint": "check",
-            "check": "slut_dybde >= 0.1::double precision AND slut_dybde <= 99.9::double precision"
-        },
-        {
-            "name": "t_5003_slut_kote_ck",
-            "constraint": "check",
-            "check": "slut_kote >= '-10.0'::numeric::double precision AND slut_kote <= 200.0::double precision"
-        },
-        {
-            "name": "t_5003_start_dybde_ck",
-            "constraint": "check",
-            "check": "start_dybde >= 0.1::double precision AND start_dybde <= 99.9::double precision"
-        },
-        {
-            "name": "t_5003_start_kote_ck",
-            "constraint": "check",
-            "check": "start_kote >= '-10.0'::numeric::double precision AND start_kote <= 200.0::double precision"
-        },
-        {
-            "name": "t_5003_draenledn_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5003_d_basis_datakilde_fk",
             "constraint": "foreign",
             "columns": [
@@ -544,6 +502,16 @@
             "referenced_columns": [
                 "datakilde_kode"
             ]
+        },
+        {
+            "name": "t_5003_diameter_mm_ck",
+            "constraint": "check",
+            "check": "diameter_mm::double precision >= 1::double precision AND diameter_mm::double precision <= 999::double precision"
+        },
+        {
+            "name": "t_5003_diameter_tommer_ck",
+            "constraint": "check",
+            "check": "diameter_tommer >= 0.01::double precision AND diameter_tommer <= 39.99::double precision"
         },
         {
             "name": "t_5003_draenledn_d_5003_klasse_fk",
@@ -588,8 +556,42 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5003_draenledn_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5003_fald_promille_ck",
+            "constraint": "check",
+            "check": "fald_promille >= 0.0::double precision AND fald_promille <= 1000.0::double precision"
+        },
+        {
+            "name": "t_5003_slut_dybde_ck",
+            "constraint": "check",
+            "check": "slut_dybde >= 0.1::double precision AND slut_dybde <= 99.9::double precision"
+        },
+        {
+            "name": "t_5003_slut_kote_ck",
+            "constraint": "check",
+            "check": "slut_kote >= '-10.0'::numeric::double precision AND slut_kote <= 200.0::double precision"
+        },
+        {
+            "name": "t_5003_start_dybde_ck",
+            "constraint": "check",
+            "check": "start_dybde >= 0.1::double precision AND start_dybde <= 99.9::double precision"
+        },
+        {
+            "name": "t_5003_start_kote_ck",
+            "constraint": "check",
+            "check": "start_kote >= '-10.0'::numeric::double precision AND start_kote <= 200.0::double precision"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 20,
@@ -626,6 +628,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5003_draenledn_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5003_draenledn_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5003_draenledn_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5003_draenledn_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5003_draenledn_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5003_draenledn_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5003_draenledn_t\/workflow-items"
     }
 }

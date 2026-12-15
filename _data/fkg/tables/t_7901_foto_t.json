@@ -225,6 +225,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 8,
@@ -249,6 +251,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_7901_foto_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_7901_foto_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_7901_foto_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_7901_foto_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_7901_foto_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_7901_foto_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_7901_foto_t\/workflow-items"
     }
 }

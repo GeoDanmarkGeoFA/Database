@@ -533,23 +533,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6121_stor_ud_arr_t_antal_personer_ck",
-            "constraint": "check",
-            "check": "antal_personer >= 0 AND antal_personer <= 999999"
-        },
-        {
-            "name": "t_6121_stor_ud_arr_t_sua_tlfnr_ck",
-            "constraint": "check",
-            "check": "sua_tlfnr >= 10000000 AND sua_tlfnr <= 99999999"
-        },
-        {
-            "name": "t_6121_stor_ud_arr_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6121_stor_ud_arr_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -559,6 +542,18 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6121_stor_ud_arr_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6121_stor_ud_arr_t_antal_personer_ck",
+            "constraint": "check",
+            "check": "antal_personer >= 0 AND antal_personer <= 999999"
         },
         {
             "name": "t_6121_stor_ud_arr_t_d_6121_sua_fk",
@@ -636,8 +631,15 @@
             "referenced_columns": [
                 "vejkode"
             ]
+        },
+        {
+            "name": "t_6121_stor_ud_arr_t_sua_tlfnr_ck",
+            "constraint": "check",
+            "check": "sua_tlfnr >= 10000000 AND sua_tlfnr <= 99999999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 22,
@@ -676,6 +678,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6121_stor_ud_arr_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6121_stor_ud_arr_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6121_stor_ud_arr_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6121_stor_ud_arr_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6121_stor_ud_arr_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6121_stor_ud_arr_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6121_stor_ud_arr_t\/workflow-items"
     }
 }

@@ -235,13 +235,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5506_spildev_pl_pkt_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5506_spildev_pl_pkt_d_5506_anlaeg_status_fk",
             "constraint": "foreign",
             "columns": [
@@ -284,8 +277,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5506_spildev_pl_pkt_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 9,
@@ -311,6 +313,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5506_spildev_pl_pkt_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5506_spildev_pl_pkt_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5506_spildev_pl_pkt_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5506_spildev_pl_pkt_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5506_spildev_pl_pkt_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5506_spildev_pl_pkt_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5506_spildev_pl_pkt_t\/workflow-items"
     }
 }

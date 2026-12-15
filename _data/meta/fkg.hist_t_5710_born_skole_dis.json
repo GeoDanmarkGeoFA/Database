@@ -1,5 +1,6 @@
 {
     "title": "HISTORISK B\u00f8rne- og skoledistrikter (5710)",
+    "abstract": null,
     "group": "Historisk",
     "sort_id": 0,
     "tags": [
@@ -16,6 +17,7 @@
         "vidi_layer_editable": true,
         "max_zoom_level_table_click": "17"
     },
+    "desc": null,
     "_uuid": "1efdeca6-4cba-4956-a341-aa2a36005d25",
     "_schema": "fkg",
     "_rel": "hist_t_5710_born_skole_dis",
@@ -26,6 +28,14 @@
     "_geom_type": "MULTIPOLYGON",
     "_srid": 25832,
     "_authentication": "Write",
+    "_children": null,
+    "_versioning": false,
+    "_qgis": false,
+    "base_layer": false,
+    "not_queryable": false,
+    "skip_conflict": false,
+    "meta_url": null,
+    "legend_url": null,
     "fields": {
         "temakode": {
             "_type": "integer",
@@ -40,7 +50,20 @@
             "queryable": false,
             "sort_id": 10,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "temanavn": {
             "_type": "text",
@@ -55,7 +78,20 @@
             "queryable": false,
             "sort_id": 20,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "objekt_id": {
             "_type": "uuid",
@@ -70,7 +106,20 @@
             "queryable": false,
             "sort_id": 30,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "versions_id": {
             "_type": "uuid",
@@ -85,7 +134,20 @@
             "queryable": false,
             "sort_id": 40,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "systid_fra": {
             "_type": "timestamp with time zone",
@@ -100,7 +162,20 @@
             "queryable": false,
             "sort_id": 50,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "systid_til": {
             "_type": "timestamp with time zone",
@@ -115,7 +190,20 @@
             "queryable": false,
             "sort_id": 60,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "oprettet": {
             "_type": "timestamp with time zone",
@@ -130,7 +218,20 @@
             "queryable": false,
             "sort_id": 70,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "cvr_kode": {
             "_type": "integer",
@@ -227,6 +328,10 @@
                 {
                     "value": 17156616,
                     "alias": "Dansk e-Mobilitet"
+                },
+                {
+                    "value": 17579339,
+                    "alias": "VisitAarhus"
                 },
                 {
                     "value": 18282690,
@@ -705,6 +810,10 @@
                     "alias": "Spirii"
                 },
                 {
+                    "value": 41241985,
+                    "alias": "Geopark Vestjylland"
+                },
+                {
                     "value": 41333014,
                     "alias": "Mors\u00f8 Kommune"
                 },
@@ -727,6 +836,10 @@
                 {
                     "value": 43324942,
                     "alias": "Frie Fodspor ApS"
+                },
+                {
+                    "value": 43841343,
+                    "alias": "Torgius IT & Consulting ApS"
                 },
                 {
                     "value": 44023911,
@@ -834,7 +947,20 @@
                 "_rel": "fkg.d_basis_ansvarlig_myndighed",
                 "_value": "cvr_kode",
                 "_text": "cvr_navn"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "cvr_navn": {
             "_type": "character varying",
@@ -849,7 +975,20 @@
             "queryable": true,
             "sort_id": 90,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "kommunekode": {
             "_type": "integer",
@@ -864,7 +1003,20 @@
             "queryable": false,
             "sort_id": 100,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "bruger_id": {
             "_type": "character varying",
@@ -879,7 +1031,20 @@
             "queryable": false,
             "sort_id": 110,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "oprindkode": {
             "_type": "integer",
@@ -951,7 +1116,20 @@
                 "_rel": "fkg.d_basis_oprindelse",
                 "_value": "oprindkode",
                 "_text": "oprindelse"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "oprindelse": {
             "_type": "character varying",
@@ -966,7 +1144,20 @@
             "queryable": false,
             "sort_id": 130,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "statuskode": {
             "_type": "integer",
@@ -1006,7 +1197,20 @@
                 "_rel": "fkg.d_basis_status",
                 "_value": "statuskode",
                 "_text": "status"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "status": {
             "_type": "character varying",
@@ -1021,7 +1225,20 @@
             "queryable": false,
             "sort_id": 150,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "off_kode": {
             "_type": "integer",
@@ -1053,7 +1270,20 @@
                 "_rel": "fkg.d_basis_offentlig",
                 "_value": "off_kode",
                 "_text": "offentlig"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "offentlig": {
             "_type": "character varying",
@@ -1068,7 +1298,20 @@
             "queryable": false,
             "sort_id": 170,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "noegle": {
             "_type": "character varying",
@@ -1083,7 +1326,20 @@
             "queryable": false,
             "sort_id": 175,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "note": {
             "_type": "character varying",
@@ -1098,7 +1354,20 @@
             "queryable": false,
             "sort_id": 177,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_distrikt_nr": {
             "_type": "integer",
@@ -1113,7 +1382,20 @@
             "queryable": true,
             "sort_id": 180,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_distrikt_navn": {
             "_type": "character varying",
@@ -1128,7 +1410,20 @@
             "queryable": true,
             "sort_id": 190,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_distrikt_type_kode": {
             "_type": "integer",
@@ -1208,7 +1503,20 @@
                 "_rel": "fkg.d_5710_udd_distrikt_type",
                 "_value": "udd_distrikt_type_kode",
                 "_text": "udd_distrikt_type"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_distrikt_type": {
             "_type": "character varying",
@@ -1223,7 +1531,20 @@
             "queryable": true,
             "sort_id": 210,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "starttrin_kode": {
             "_type": "integer",
@@ -1303,7 +1624,20 @@
                 "_rel": "fkg.d_basis_trin",
                 "_value": "trin_kode",
                 "_text": "trin"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "starttrin": {
             "_type": "character varying",
@@ -1318,7 +1652,20 @@
             "queryable": true,
             "sort_id": 230,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "sluttrin_kode": {
             "_type": "integer",
@@ -1398,7 +1745,20 @@
                 "_rel": "fkg.d_basis_trin",
                 "_value": "trin_kode",
                 "_text": "trin"
-            }
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "slutttrin": {
             "_type": "character varying",
@@ -1413,7 +1773,20 @@
             "queryable": true,
             "sort_id": 250,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "sagsnr": {
             "_type": "character varying",
@@ -1428,7 +1801,20 @@
             "queryable": false,
             "sort_id": 270,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "link": {
             "_type": "character varying",
@@ -1443,7 +1829,20 @@
             "queryable": false,
             "sort_id": 280,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": true,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "geometri": {
             "_type": "geometry",
@@ -1458,7 +1857,20 @@
             "queryable": false,
             "sort_id": 290,
             "desc": "",
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_hovedomr_nr": {
             "_type": "integer",
@@ -1473,7 +1885,20 @@
             "queryable": false,
             "sort_id": null,
             "desc": null,
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_hovedomr_navn": {
             "_type": "character varying",
@@ -1488,7 +1913,20 @@
             "queryable": false,
             "sort_id": null,
             "desc": null,
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_delomr_nr": {
             "_type": "integer",
@@ -1503,7 +1941,20 @@
             "queryable": false,
             "sort_id": null,
             "desc": null,
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         },
         "udd_delomr_navn": {
             "_type": "character varying",
@@ -1518,7 +1969,20 @@
             "queryable": false,
             "sort_id": null,
             "desc": null,
-            "properties": null
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
         }
     }
 }

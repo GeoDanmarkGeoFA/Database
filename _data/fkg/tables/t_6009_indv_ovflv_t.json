@@ -187,6 +187,17 @@
     ],
     "constraints": [
         {
+            "name": "t_6009_indv_ovflv_generel_fk",
+            "constraint": "foreign",
+            "columns": [
+                "versions_id"
+            ],
+            "referenced_table": "generel",
+            "referenced_columns": [
+                "versions_id"
+            ]
+        },
+        {
             "name": "t_6009_indv_ovflv_indv_kapacitet_ck",
             "constraint": "check",
             "check": "indv_kapacitet >= 0.01::double precision AND indv_kapacitet <= 99999.99::double precision"
@@ -197,19 +208,10 @@
             "columns": [
                 "versions_id"
             ]
-        },
-        {
-            "name": "t_6009_indv_ovflv_generel_fk",
-            "constraint": "foreign",
-            "columns": [
-                "versions_id"
-            ],
-            "referenced_table": "generel",
-            "referenced_columns": [
-                "versions_id"
-            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 7,
@@ -233,6 +235,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6009_indv_ovflv_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6009_indv_ovflv_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6009_indv_ovflv_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6009_indv_ovflv_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6009_indv_ovflv_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6009_indv_ovflv_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6009_indv_ovflv_t\/workflow-items"
     }
 }

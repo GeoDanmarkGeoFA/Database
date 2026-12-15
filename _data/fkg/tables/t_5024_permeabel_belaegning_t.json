@@ -683,28 +683,6 @@
             "check": "bundkote >= '-999999.99'::numeric AND bundkote <= 999999.99"
         },
         {
-            "name": "t_5024_permeabel_belaegning_forsinkelsesvolumen_ck",
-            "constraint": "check",
-            "check": "forsinkelsesvolumen >= 0::numeric AND forsinkelsesvolumen <= 999999.99"
-        },
-        {
-            "name": "t_5024_permeabel_belaegning_haeldning_ck",
-            "constraint": "check",
-            "check": "haeldning >= 0::numeric AND haeldning <= 100::numeric"
-        },
-        {
-            "name": "t_5024_permeabel_belaegning_topkote_ck",
-            "constraint": "check",
-            "check": "topkote >= '-999999.99'::numeric AND topkote <= 999999.99"
-        },
-        {
-            "name": "t_5024_permeabel_belaegning_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5024_permeabel_belaegning_d_basis_driftsstatus_fk",
             "constraint": "foreign",
             "columns": [
@@ -793,6 +771,11 @@
             ]
         },
         {
+            "name": "t_5024_permeabel_belaegning_forsinkelsesvolumen_ck",
+            "constraint": "check",
+            "check": "forsinkelsesvolumen >= 0::numeric AND forsinkelsesvolumen <= 999999.99"
+        },
+        {
             "name": "t_5024_permeabel_belaegning_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -802,8 +785,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5024_permeabel_belaegning_haeldning_ck",
+            "constraint": "check",
+            "check": "haeldning >= 0::numeric AND haeldning <= 100::numeric"
+        },
+        {
+            "name": "t_5024_permeabel_belaegning_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5024_permeabel_belaegning_topkote_ck",
+            "constraint": "check",
+            "check": "topkote >= '-999999.99'::numeric AND topkote <= 999999.99"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 28,
@@ -848,6 +850,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5024_permeabel_belaegning_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5024_permeabel_belaegning_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5024_permeabel_belaegning_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5024_permeabel_belaegning_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5024_permeabel_belaegning_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5024_permeabel_belaegning_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5024_permeabel_belaegning_t\/workflow-items"
     }
 }

@@ -329,28 +329,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5508_husst_moel_hoejde_ck",
-            "constraint": "check",
-            "check": "hoejde >= 0.1::double precision AND hoejde <= 49.9::double precision"
-        },
-        {
-            "name": "t_5508_husst_moel_kapacitet_ck",
-            "constraint": "check",
-            "check": "kapacitet >= 0.1::double precision AND kapacitet <= 6.0::double precision"
-        },
-        {
-            "name": "t_5508_husst_moel_konsekvenszone_ck",
-            "constraint": "check",
-            "check": "konsekvenszone >= 0.1::double precision AND konsekvenszone <= 999.9::double precision"
-        },
-        {
-            "name": "t_5508_husst_moel_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5508_husst_moel_d5508_stoej_fk",
             "constraint": "foreign",
             "columns": [
@@ -393,8 +371,32 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5508_husst_moel_hoejde_ck",
+            "constraint": "check",
+            "check": "hoejde >= 0.1::double precision AND hoejde <= 49.9::double precision"
+        },
+        {
+            "name": "t_5508_husst_moel_kapacitet_ck",
+            "constraint": "check",
+            "check": "kapacitet >= 0.1::double precision AND kapacitet <= 6.0::double precision"
+        },
+        {
+            "name": "t_5508_husst_moel_konsekvenszone_ck",
+            "constraint": "check",
+            "check": "konsekvenszone >= 0.1::double precision AND konsekvenszone <= 999.9::double precision"
+        },
+        {
+            "name": "t_5508_husst_moel_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 13,
@@ -424,6 +426,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5508_husst_moel_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5508_husst_moel_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5508_husst_moel_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5508_husst_moel_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5508_husst_moel_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5508_husst_moel_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5508_husst_moel_t\/workflow-items"
     }
 }

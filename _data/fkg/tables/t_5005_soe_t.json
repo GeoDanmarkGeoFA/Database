@@ -375,28 +375,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5005_soe_fot_id_ck",
-            "constraint": "check",
-            "check": "fot_id >= 0 AND fot_id <= '2147483648'::bigint"
-        },
-        {
-            "name": "t_5005_soe_opholdstid_ck",
-            "constraint": "check",
-            "check": "opholdstid >= 0.1::double precision AND opholdstid <= 99.9::double precision"
-        },
-        {
-            "name": "t_5005_soe_volumen_ck",
-            "constraint": "check",
-            "check": "volumen >= 0.1::double precision AND volumen <= 999.9::double precision"
-        },
-        {
-            "name": "t_5005_soe_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5005_soe_d_5005_habitat_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -441,6 +419,11 @@
             ]
         },
         {
+            "name": "t_5005_soe_fot_id_ck",
+            "constraint": "check",
+            "check": "fot_id >= 0 AND fot_id <= '2147483648'::bigint"
+        },
+        {
             "name": "t_5005_soe_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -450,8 +433,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5005_soe_opholdstid_ck",
+            "constraint": "check",
+            "check": "opholdstid >= 0.1::double precision AND opholdstid <= 99.9::double precision"
+        },
+        {
+            "name": "t_5005_soe_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5005_soe_volumen_ck",
+            "constraint": "check",
+            "check": "volumen >= 0.1::double precision AND volumen <= 999.9::double precision"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 15,
@@ -483,6 +485,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5005_soe_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5005_soe_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5005_soe_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5005_soe_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5005_soe_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5005_soe_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5005_soe_t\/workflow-items"
     }
 }

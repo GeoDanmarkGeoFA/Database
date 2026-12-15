@@ -292,33 +292,6 @@
             "check": "adm_vejnr >= 1 AND adm_vejnr <= 9999999"
         },
         {
-            "name": "t_5600_vintervedl_frakm_ck",
-            "constraint": "check",
-            "check": "frakm >= 1 AND frakm <= 999"
-        },
-        {
-            "name": "t_5600_vintervedl_fram_ck",
-            "constraint": "check",
-            "check": "fram >= 1 AND fram <= 999"
-        },
-        {
-            "name": "t_5600_vintervedl_tilkm_ck",
-            "constraint": "check",
-            "check": "tilkm >= 1 AND tilkm <= 999"
-        },
-        {
-            "name": "t_5600_vintervedl_tilm_ck",
-            "constraint": "check",
-            "check": "tilm >= 1 AND tilm <= 999"
-        },
-        {
-            "name": "t_5600_vintervedl_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5600_vintervedl_d_5600_vinterklasse_fk",
             "constraint": "foreign",
             "columns": [
@@ -341,6 +314,16 @@
             ]
         },
         {
+            "name": "t_5600_vintervedl_frakm_ck",
+            "constraint": "check",
+            "check": "frakm >= 1 AND frakm <= 999"
+        },
+        {
+            "name": "t_5600_vintervedl_fram_ck",
+            "constraint": "check",
+            "check": "fram >= 1 AND fram <= 999"
+        },
+        {
             "name": "t_5600_vintervedl_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -350,8 +333,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5600_vintervedl_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5600_vintervedl_tilkm_ck",
+            "constraint": "check",
+            "check": "tilkm >= 1 AND tilkm <= 999"
+        },
+        {
+            "name": "t_5600_vintervedl_tilm_ck",
+            "constraint": "check",
+            "check": "tilm >= 1 AND tilm <= 999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 11,
@@ -379,6 +381,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5600_vintervedl_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5600_vintervedl_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5600_vintervedl_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5600_vintervedl_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5600_vintervedl_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5600_vintervedl_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5600_vintervedl_t\/workflow-items"
     }
 }

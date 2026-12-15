@@ -255,18 +255,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6117_inds_pkt_vej_afstand_ck",
-            "constraint": "check",
-            "check": "vej_afstand >= 1 AND vej_afstand <= 9999"
-        },
-        {
-            "name": "t_6117_inds_pkt_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6117_inds_pkt_d_6117_indsatstype_fk",
             "constraint": "foreign",
             "columns": [
@@ -287,8 +275,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6117_inds_pkt_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_6117_inds_pkt_vej_afstand_ck",
+            "constraint": "check",
+            "check": "vej_afstand >= 1 AND vej_afstand <= 9999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 10,
@@ -315,6 +317,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6117_inds_pkt_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6117_inds_pkt_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6117_inds_pkt_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6117_inds_pkt_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6117_inds_pkt_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6117_inds_pkt_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6117_inds_pkt_t\/workflow-items"
     }
 }

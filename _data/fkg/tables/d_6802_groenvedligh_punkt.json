@@ -134,6 +134,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 5,
@@ -149,6 +151,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_groenvedligh_punkt\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_groenvedligh_punkt\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_groenvedligh_punkt\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_groenvedligh_punkt\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_groenvedligh_punkt\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_groenvedligh_punkt\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_groenvedligh_punkt\/workflow-items"
     }
 }

@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_ja_nej_ved_ikke\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_ja_nej_ved_ikke\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_ja_nej_ved_ikke\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_ja_nej_ved_ikke\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_ja_nej_ved_ikke\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_ja_nej_ved_ikke\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6122_ja_nej_ved_ikke\/workflow-items"
     }
 }

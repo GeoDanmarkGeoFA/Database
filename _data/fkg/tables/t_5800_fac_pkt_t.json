@@ -1346,23 +1346,6 @@
             "check": "antal_pl >= 0 AND antal_pl <= 9999"
         },
         {
-            "name": "t_5800_fac_pkt_saeson_sl_aar_skal_vaere_1_ck",
-            "constraint": "check",
-            "check": "date_part('year'::text, saeson_sl"
-        },
-        {
-            "name": "t_5800_fac_pkt_saeson_st_aar_skal_vaere_1_ck",
-            "constraint": "check",
-            "check": "date_part('year'::text, saeson_st"
-        },
-        {
-            "name": "t_5800_fac_pkt_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5800_fac_pkt_d_5800_facilitet_fk",
             "constraint": "foreign",
             "columns": [
@@ -1526,8 +1509,27 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5800_fac_pkt_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5800_fac_pkt_saeson_sl_aar_skal_vaere_1_ck",
+            "constraint": "check",
+            "check": "date_part('year'::text, saeson_sl"
+        },
+        {
+            "name": "t_5800_fac_pkt_saeson_st_aar_skal_vaere_1_ck",
+            "constraint": "check",
+            "check": "date_part('year'::text, saeson_st"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 58,
@@ -1602,6 +1604,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5800_fac_pkt_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5800_fac_pkt_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5800_fac_pkt_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5800_fac_pkt_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5800_fac_pkt_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5800_fac_pkt_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5800_fac_pkt_t\/workflow-items"
     }
 }

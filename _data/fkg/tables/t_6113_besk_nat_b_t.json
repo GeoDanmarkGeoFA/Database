@@ -97,13 +97,6 @@
     ],
     "constraints": [
         {
-            "name": "t_6113_besk_nat_b_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_6113_besk_nat_b_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -113,8 +106,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_6113_besk_nat_b_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 3,
@@ -134,6 +136,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6113_besk_nat_b_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6113_besk_nat_b_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6113_besk_nat_b_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6113_besk_nat_b_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6113_besk_nat_b_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6113_besk_nat_b_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6113_besk_nat_b_t\/workflow-items"
     }
 }

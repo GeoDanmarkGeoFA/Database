@@ -358,33 +358,6 @@
             "check": "brine_maengde >= 1 AND brine_maengde <= 99999"
         },
         {
-            "name": "t_5902_jordv_anl_faerdigmeldingsdato_ck",
-            "constraint": "check",
-            "check": "faerdigmeldingsdato >= '2006-12-31'::date AND faerdigmeldingsdato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_5902_jordv_anl_strenge_antal_ck",
-            "constraint": "check",
-            "check": "strenge_antal >= 1 AND strenge_antal <= 999"
-        },
-        {
-            "name": "t_5902_jordv_anl_strenge_laengde_samlede_ck",
-            "constraint": "check",
-            "check": "strenge_laengde_samlede >= 1 AND strenge_laengde_samlede <= 9999"
-        },
-        {
-            "name": "t_5902_jordv_anl_tilladelses_dato_ck",
-            "constraint": "check",
-            "check": "tilladelses_dato >= '2006-12-31'::date AND tilladelses_dato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_5902_jordv_anl_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5902_jordv_anl_d_5902_vaeske_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -407,6 +380,11 @@
             ]
         },
         {
+            "name": "t_5902_jordv_anl_faerdigmeldingsdato_ck",
+            "constraint": "check",
+            "check": "faerdigmeldingsdato >= '2006-12-31'::date AND faerdigmeldingsdato <= '2999-12-31'::date"
+        },
+        {
             "name": "t_5902_jordv_anl_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -416,8 +394,32 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5902_jordv_anl_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5902_jordv_anl_strenge_antal_ck",
+            "constraint": "check",
+            "check": "strenge_antal >= 1 AND strenge_antal <= 999"
+        },
+        {
+            "name": "t_5902_jordv_anl_strenge_laengde_samlede_ck",
+            "constraint": "check",
+            "check": "strenge_laengde_samlede >= 1 AND strenge_laengde_samlede <= 9999"
+        },
+        {
+            "name": "t_5902_jordv_anl_tilladelses_dato_ck",
+            "constraint": "check",
+            "check": "tilladelses_dato >= '2006-12-31'::date AND tilladelses_dato <= '2999-12-31'::date"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 14,
@@ -448,6 +450,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5902_jordv_anl_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5902_jordv_anl_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5902_jordv_anl_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5902_jordv_anl_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5902_jordv_anl_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5902_jordv_anl_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5902_jordv_anl_t\/workflow-items"
     }
 }

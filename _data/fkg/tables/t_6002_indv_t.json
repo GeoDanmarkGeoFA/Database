@@ -345,9 +345,31 @@
     ],
     "constraints": [
         {
+            "name": "t_6002_indv_d_basis_vandv_fk",
+            "constraint": "foreign",
+            "columns": [
+                "vandv_nr"
+            ],
+            "referenced_table": "d_basis_vandv_nr",
+            "referenced_columns": [
+                "vandv_nr"
+            ]
+        },
+        {
             "name": "t_6002_indv_dato_beregn_ck",
             "constraint": "check",
             "check": "dato_beregn >= '2006-12-31'::date AND dato_beregn <= '2999-12-31'::date"
+        },
+        {
+            "name": "t_6002_indv_generel_fk",
+            "constraint": "foreign",
+            "columns": [
+                "versions_id"
+            ],
+            "referenced_table": "generel",
+            "referenced_columns": [
+                "versions_id"
+            ]
         },
         {
             "name": "t_6002_indv_indv_maengde_aar_ck",
@@ -360,30 +382,10 @@
             "columns": [
                 "versions_id"
             ]
-        },
-        {
-            "name": "t_6002_indv_d_basis_vandv_fk",
-            "constraint": "foreign",
-            "columns": [
-                "vandv_nr"
-            ],
-            "referenced_table": "d_basis_vandv_nr",
-            "referenced_columns": [
-                "vandv_nr"
-            ]
-        },
-        {
-            "name": "t_6002_indv_generel_fk",
-            "constraint": "foreign",
-            "columns": [
-                "versions_id"
-            ],
-            "referenced_table": "generel",
-            "referenced_columns": [
-                "versions_id"
-            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 14,
@@ -414,6 +416,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_6002_indv_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_6002_indv_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_6002_indv_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6002_indv_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_6002_indv_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_6002_indv_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_6002_indv_t\/workflow-items"
     }
 }

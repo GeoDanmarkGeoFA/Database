@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6200_jordtype\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6200_jordtype\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6200_jordtype\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6200_jordtype\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6200_jordtype\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6200_jordtype\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6200_jordtype\/workflow-items"
     }
 }

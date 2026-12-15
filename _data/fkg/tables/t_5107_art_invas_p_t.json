@@ -504,23 +504,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5107_art_invas_p_seneste_tilsyn_udbredelse_ck",
-            "constraint": "check",
-            "check": "start_udbredelse >= 0 AND start_udbredelse <= 9999"
-        },
-        {
-            "name": "t_5107_art_invas_p_start_udbredelse_ck",
-            "constraint": "check",
-            "check": "start_udbredelse >= 0 AND start_udbredelse <= 9999"
-        },
-        {
-            "name": "t_5107_art_invas_p_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5107_art_invas_p_d_basis_ia_status_kode_fk",
             "constraint": "foreign",
             "columns": [
@@ -565,6 +548,23 @@
             ]
         },
         {
+            "name": "t_5107_art_invas_p_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5107_art_invas_p_seneste_tilsyn_udbredelse_ck",
+            "constraint": "check",
+            "check": "start_udbredelse >= 0 AND start_udbredelse <= 9999"
+        },
+        {
+            "name": "t_5107_art_invas_p_start_udbredelse_ck",
+            "constraint": "check",
+            "check": "start_udbredelse >= 0 AND start_udbredelse <= 9999"
+        },
+        {
             "name": "t_5107_art_invas_p_t_d_basis_invasivart",
             "constraint": "foreign",
             "columns": [
@@ -576,6 +576,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 21,
@@ -613,6 +615,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5107_art_invas_p_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5107_art_invas_p_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5107_art_invas_p_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5107_art_invas_p_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5107_art_invas_p_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5107_art_invas_p_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5107_art_invas_p_t\/workflow-items"
     }
 }

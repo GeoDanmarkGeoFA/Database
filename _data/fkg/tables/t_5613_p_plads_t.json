@@ -299,18 +299,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5613_p_plads_t_areal_check",
-            "constraint": "check",
-            "check": "p_antal >= 1 AND p_antal <= 9999"
-        },
-        {
-            "name": "t_5613_p_plads_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5613_p_plads_d_5613_p_tid_fk",
             "constraint": "foreign",
             "columns": [
@@ -331,8 +319,22 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5613_p_plads_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5613_p_plads_t_areal_check",
+            "constraint": "check",
+            "check": "p_antal >= 1 AND p_antal <= 9999"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 12,
@@ -361,6 +363,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5613_p_plads_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5613_p_plads_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5613_p_plads_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5613_p_plads_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5613_p_plads_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5613_p_plads_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5613_p_plads_t\/workflow-items"
     }
 }

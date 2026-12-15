@@ -151,9 +151,15 @@
     ],
     "constraints": [
         {
-            "name": "geo_ck",
-            "constraint": "check",
-            "check": "geo = ANY (ARRAY['P'::bpchar, 'L'::bpchar, 'F'::bpchar]"
+            "name": "d_tabel_d_temagruppe_fk",
+            "constraint": "foreign",
+            "columns": [
+                "temagruppe_id"
+            ],
+            "referenced_table": "d_temagruppe",
+            "referenced_columns": [
+                "temagruppe_id"
+            ]
         },
         {
             "name": "d_tabel_pk",
@@ -177,17 +183,13 @@
             ]
         },
         {
-            "name": "d_tabel_d_temagruppe_fk",
-            "constraint": "foreign",
-            "columns": [
-                "temagruppe_id"
-            ],
-            "referenced_table": "d_temagruppe",
-            "referenced_columns": [
-                "temagruppe_id"
-            ]
+            "name": "geo_ck",
+            "constraint": "check",
+            "check": "geo = ANY (ARRAY['P'::bpchar, 'L'::bpchar, 'F'::bpchar]"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 5,
@@ -203,6 +205,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_tabel\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_tabel\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_tabel\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_tabel\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_tabel\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_tabel\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_tabel\/workflow-items"
     }
 }

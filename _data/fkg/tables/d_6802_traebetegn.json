@@ -156,6 +156,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 6,
@@ -172,6 +174,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_traebetegn\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_traebetegn\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_traebetegn\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_traebetegn\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_traebetegn\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_traebetegn\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_6802_traebetegn\/workflow-items"
     }
 }

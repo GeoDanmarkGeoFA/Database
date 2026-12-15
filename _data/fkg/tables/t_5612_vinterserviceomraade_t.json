@@ -367,23 +367,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5612_vinterserviceomraade_t_areal_check",
-            "constraint": "check",
-            "check": "areal >= 1 AND areal <= 5000"
-        },
-        {
-            "name": "t_5612_vinterserviceomraade_t_norm_tid_check",
-            "constraint": "check",
-            "check": "norm_tid >= 1 AND norm_tid <= 5000"
-        },
-        {
-            "name": "t_5612_vinterserviceomr_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5612_vinterserviceomr_generel_fk",
             "constraint": "foreign",
             "columns": [
@@ -391,6 +374,13 @@
             ],
             "referenced_table": "generel",
             "referenced_columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5612_vinterserviceomr_pk",
+            "constraint": "primary",
+            "columns": [
                 "versions_id"
             ]
         },
@@ -404,8 +394,20 @@
             "referenced_columns": [
                 "vinterserviceomraade_kode"
             ]
+        },
+        {
+            "name": "t_5612_vinterserviceomraade_t_areal_check",
+            "constraint": "check",
+            "check": "areal >= 1 AND areal <= 5000"
+        },
+        {
+            "name": "t_5612_vinterserviceomraade_t_norm_tid_check",
+            "constraint": "check",
+            "check": "norm_tid >= 1 AND norm_tid <= 5000"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 15,
@@ -437,6 +439,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5612_vinterserviceomraade_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5612_vinterserviceomraade_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5612_vinterserviceomraade_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5612_vinterserviceomraade_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5612_vinterserviceomraade_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5612_vinterserviceomraade_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5612_vinterserviceomraade_t\/workflow-items"
     }
 }

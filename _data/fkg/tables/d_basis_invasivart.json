@@ -178,6 +178,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 7,
@@ -195,6 +197,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_invasivart\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_invasivart\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_invasivart\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_invasivart\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_invasivart\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_invasivart\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_invasivart\/workflow-items"
     }
 }

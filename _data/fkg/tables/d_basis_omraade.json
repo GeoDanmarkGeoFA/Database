@@ -134,6 +134,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 5,
@@ -149,6 +151,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_omraade\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_omraade\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_omraade\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_omraade\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_omraade\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_omraade\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_omraade\/workflow-items"
     }
 }

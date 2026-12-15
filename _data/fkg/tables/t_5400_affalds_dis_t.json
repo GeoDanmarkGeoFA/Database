@@ -282,13 +282,6 @@
             "check": "affalddistrikt_nr >= 1 AND affalddistrikt_nr <= 99999"
         },
         {
-            "name": "t_5400_affalds_dis_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5400_affalds_dis_d_5400_affalds_type_fk",
             "constraint": "foreign",
             "columns": [
@@ -309,8 +302,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5400_affalds_dis_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 11,
@@ -338,6 +340,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5400_affalds_dis_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5400_affalds_dis_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5400_affalds_dis_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5400_affalds_dis_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5400_affalds_dis_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5400_affalds_dis_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5400_affalds_dis_t\/workflow-items"
     }
 }

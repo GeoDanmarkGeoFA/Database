@@ -167,13 +167,6 @@
     ],
     "constraints": [
         {
-            "name": "t_5603_hasti_omraade_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5603_hasti_omraade_d_5603_hastighed_art_fk",
             "constraint": "foreign",
             "columns": [
@@ -205,8 +198,17 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5603_hasti_omraade_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 6,
@@ -229,6 +231,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5603_hasti_omraade_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5603_hasti_omraade_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5603_hasti_omraade_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5603_hasti_omraade_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5603_hasti_omraade_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5603_hasti_omraade_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5603_hasti_omraade_t\/workflow-items"
     }
 }

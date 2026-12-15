@@ -90,6 +90,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 3,
@@ -103,6 +105,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_postnr\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_postnr\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_postnr\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_postnr\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_postnr\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_postnr\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_postnr\/workflow-items"
     }
 }

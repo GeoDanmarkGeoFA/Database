@@ -573,48 +573,6 @@
             "check": "afs_kommunekode >= 100 AND afs_kommunekode <= 999"
         },
         {
-            "name": "t_5900_jordfl_jordflyt_dato_slut_ck",
-            "constraint": "check",
-            "check": "jordflyt_dato_slut >= '2006-12-31'::date AND jordflyt_dato_slut <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_5900_jordfl_jordflyt_dato_start_ck",
-            "constraint": "check",
-            "check": "jordflyt_dato_start >= '2006-12-13'::date AND jordflyt_dato_start <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_5900_jordfl_jordmaengde_anmeldt_ck",
-            "constraint": "check",
-            "check": "jordmaengde_anmeldt >= 1.0::double precision AND jordmaengde_anmeldt <= 9999.9::double precision"
-        },
-        {
-            "name": "t_5900_jordfl_jordmaengde_faktisk_ck",
-            "constraint": "check",
-            "check": "jordmaengde_faktisk >= 1.0::double precision AND jordmaengde_faktisk <= 9999.9::double precision"
-        },
-        {
-            "name": "t_5900_jordfl_modt_cvr_kode_ck",
-            "constraint": "check",
-            "check": "modt_cvr_kode >= 10000000 AND modt_cvr_kode <= 99999999"
-        },
-        {
-            "name": "t_5900_jordfl_modt_kommunekode_ck",
-            "constraint": "check",
-            "check": "modt_kommunekode >= 100 AND modt_kommunekode <= 999"
-        },
-        {
-            "name": "t_5900_jordfl_tillad_dato_ck",
-            "constraint": "check",
-            "check": "tillad_dato >= '2006-12-31'::date AND tillad_dato <= '2999-12-31'::date"
-        },
-        {
-            "name": "t_5900_jordfl_pk",
-            "constraint": "primary",
-            "columns": [
-                "versions_id"
-            ]
-        },
-        {
             "name": "t_5900_jordfl_d_basis_postnr_afs_fk",
             "constraint": "foreign",
             "columns": [
@@ -668,8 +626,52 @@
             "referenced_columns": [
                 "versions_id"
             ]
+        },
+        {
+            "name": "t_5900_jordfl_jordflyt_dato_slut_ck",
+            "constraint": "check",
+            "check": "jordflyt_dato_slut >= '2006-12-31'::date AND jordflyt_dato_slut <= '2999-12-31'::date"
+        },
+        {
+            "name": "t_5900_jordfl_jordflyt_dato_start_ck",
+            "constraint": "check",
+            "check": "jordflyt_dato_start >= '2006-12-13'::date AND jordflyt_dato_start <= '2999-12-31'::date"
+        },
+        {
+            "name": "t_5900_jordfl_jordmaengde_anmeldt_ck",
+            "constraint": "check",
+            "check": "jordmaengde_anmeldt >= 1.0::double precision AND jordmaengde_anmeldt <= 9999.9::double precision"
+        },
+        {
+            "name": "t_5900_jordfl_jordmaengde_faktisk_ck",
+            "constraint": "check",
+            "check": "jordmaengde_faktisk >= 1.0::double precision AND jordmaengde_faktisk <= 9999.9::double precision"
+        },
+        {
+            "name": "t_5900_jordfl_modt_cvr_kode_ck",
+            "constraint": "check",
+            "check": "modt_cvr_kode >= 10000000 AND modt_cvr_kode <= 99999999"
+        },
+        {
+            "name": "t_5900_jordfl_modt_kommunekode_ck",
+            "constraint": "check",
+            "check": "modt_kommunekode >= 100 AND modt_kommunekode <= 999"
+        },
+        {
+            "name": "t_5900_jordfl_pk",
+            "constraint": "primary",
+            "columns": [
+                "versions_id"
+            ]
+        },
+        {
+            "name": "t_5900_jordfl_tillad_dato_ck",
+            "constraint": "check",
+            "check": "tillad_dato >= '2006-12-31'::date AND tillad_dato <= '2999-12-31'::date"
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 23,
@@ -709,6 +711,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5900_jordfl_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5900_jordfl_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5900_jordfl_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5900_jordfl_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5900_jordfl_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5900_jordfl_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5900_jordfl_t\/workflow-items"
     }
 }

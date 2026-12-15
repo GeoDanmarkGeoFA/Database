@@ -172,6 +172,17 @@
             "check": "fs_cvr >= 10000000 AND fs_cvr <= 99999999"
         },
         {
+            "name": "t_5500_elfors_omr_generel_fk",
+            "constraint": "foreign",
+            "columns": [
+                "versions_id"
+            ],
+            "referenced_table": "generel",
+            "referenced_columns": [
+                "versions_id"
+            ]
+        },
+        {
             "name": "t_5500_elfors_omr_net_s_nr_ck",
             "constraint": "check",
             "check": "net_s_nr >= 0 AND net_s_nr <= 99999999"
@@ -182,19 +193,10 @@
             "columns": [
                 "versions_id"
             ]
-        },
-        {
-            "name": "t_5500_elfors_omr_generel_fk",
-            "constraint": "foreign",
-            "columns": [
-                "versions_id"
-            ],
-            "referenced_table": "generel",
-            "referenced_columns": [
-                "versions_id"
-            ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 6,
@@ -217,6 +219,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/t_5500_elfors_omr_t\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/t_5500_elfors_omr_t\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/t_5500_elfors_omr_t\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5500_elfors_omr_t\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/t_5500_elfors_omr_t\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/t_5500_elfors_omr_t\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/t_5500_elfors_omr_t\/workflow-items"
     }
 }

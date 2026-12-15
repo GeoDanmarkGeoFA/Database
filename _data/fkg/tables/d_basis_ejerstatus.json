@@ -112,6 +112,8 @@
             ]
         }
     ],
+    "versioning": false,
+    "workflow": false,
     "_type": "TABLE",
     "_events": false,
     "_column_count": 4,
@@ -126,6 +128,8 @@
         "columns": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_ejerstatus\/columns",
         "indices": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_ejerstatus\/indices",
         "constraints": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_ejerstatus\/constraints",
-        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_ejerstatus\/privileges"
+        "privileges": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_ejerstatus\/privileges",
+        "workflow_roles": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_ejerstatus\/workflow-roles",
+        "workflow_items": "\/api\/v4\/schemas\/fkg\/tables\/d_basis_ejerstatus\/workflow-items"
     }
 }
