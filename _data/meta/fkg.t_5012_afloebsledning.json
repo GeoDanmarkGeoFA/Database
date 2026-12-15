@@ -1,0 +1,2610 @@
+{
+    "title": "Afl\u00f8bsledning (5012)",
+    "abstract": null,
+    "group": "Overfladevand",
+    "sort_id": 0,
+    "tags": [
+        "udgivet",
+        "Github",
+        "Github"
+    ],
+    "properties": {
+        "formaal": "Skabe f\u00e6lles ensartede data om klimatilpasningsl\u00e6g, som kan anvendes til klimatilpasningsindsatsen i kommunerne og af andre Myndigheder og akt\u00f8rer.",
+        "temakode": "5012",
+        "temanavn": "Afl\u00f8bsledning",
+        "kle_koder": "06.00.00, 06.01, 06.03",
+        "definition": "R\u00f8r eller r\u00f8rledning, der leder dr\u00e6nvand v\u00e6k fra et fugtigt omr\u00e5de",
+        "noegle_ord": "Etableringstidspunkt, indtegningsmetode, n\u00f8jagtighedsklasse, medietype, fareklasse, tv\u00e6rsnitsform, h\u00e6ldning",
+        "beskrivelse": "R\u00f8r benyttes til underjordisk transport af vand, fx for at undg\u00e5 farer ved \u00e5bne render i st\u00e6rkt trafikerede gader, for at minimere fordampning, eller for at sikre hurtig transport bort fra omr\u00e5det. Temaet er en del af datastandarten for klimatilpasningsanl\u00e6g. L\u00e6s mere her p\u00e5 rammearkitektur.kl.dk, link: https:\/\/rammearkitektur.kl.dk\/indhold-i-rammearkitekturen\/standarder-og-forretningsmodeller\/datamodel-for-klimatilpasningsanlaeg ",
+        "geometritype": "Linje",
+        "max_features": "500",
+        "default_match": "any",
+        "load_strategy": "s",
+        "vidi_layer_type": "t,v",
+        "entydige_objekter": "-",
+        "default_layer_type": "t",
+        "minimum_stoerrelser": "0,1 m",
+        "vidi_layer_editable": true,
+        "geometrisk_konsistens": "Registres gerne med snap til andre elementer der afledes fra i samme LAR-projekt",
+        "noegleord_hovedgruppe": "Lokal afledning af regnvand (LAR)",
+        "registreringsinstruks": "Ved \u2019er del af\u2019 angives en reference til det LAR-projekt som afl\u00f8bsledningen er en del af. N\u00e5r etableringstidspunktet udfyldes, kan der med fordel blot angives et \u00e5rstal hvis den eksakte dato ikke kendes - tidsangivelsen kan ogs\u00e5 v\u00e6re \u201dukendt\u201d, dog med sikkerhed f\u00f8r en given dato. Er etableringstidspunktet efter 2023, og \u00f8nsker du at kunne udveksle oplysninger med LER, skal du skrive den fulde dato. \u2019Udvendig diameter\u2019 udfyldes kun p\u00e5 runde ledninger, p\u00e5 samme m\u00e5de udfyldes \u2019udvendig bredde\u2019 og \u2019udvendig h\u00f8jde\u2019 kun p\u00e5 ledninger der ikke er runde. Er etableringstidspunktet efter 2023, og \u00f8nsker du at kunne udveksle oplysninger med LER, er udvendige m\u00e5l et krav. Alle m\u00e5l angives i mm.",
+        "klassificering_opdeling": "Opdeles i forsynings art, klimatilpasningsfunktion m.fl.",
+        "max_zoom_level_table_click": "17",
+        "geometrisk_konsistens_andre": "-"
+    },
+    "desc": null,
+    "_uuid": "ff4e52e1-df80-4079-acf4-0e4c1fa7ebaa",
+    "_schema": "fkg",
+    "_rel": "t_5012_afloebsledning",
+    "_geometry_column": "geometri",
+    "_pkey": "objekt_id",
+    "_rel_type": "VIEW",
+    "_coord_dimension": 2,
+    "_geom_type": "MULTILINESTRING",
+    "_srid": 25832,
+    "_authentication": "Write",
+    "_children": null,
+    "_versioning": false,
+    "_qgis": false,
+    "base_layer": false,
+    "not_queryable": false,
+    "skip_conflict": false,
+    "meta_url": null,
+    "legend_url": null,
+    "fields": {
+        "temakode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 10,
+            "desc": "Kode for temanavn. Eksempel: 6400",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "temanavn": {
+            "_type": "text",
+            "_full_type": "text",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1073741824,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 20,
+            "desc": "Temanavn. Eksempel: Brandhane",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "objekt_id": {
+            "_type": "uuid",
+            "_full_type": "uuid",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 16,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 30,
+            "desc": "Entydig databasen\u00f8gle over tid. Eksempel: E6AB20EA-67E4-4C11-A051-B50A084788A3",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "versions_id": {
+            "_type": "uuid",
+            "_full_type": "uuid",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 16,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 40,
+            "desc": "Unik versions-id databasen\u00f8gle. Eksempel: E6AB20EA-67E4-4C11-A051-B50A084788A3",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "systid_fra": {
+            "_type": "timestamp with time zone",
+            "_full_type": "timestamp with time zone",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 8,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 50,
+            "desc": "Start systemtid. Eksempel: 2006-12-31T23:59:00.000+01:00",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "systid_til": {
+            "_type": "timestamp with time zone",
+            "_full_type": "timestamp with time zone",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 8,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 60,
+            "desc": "Slut systemtid. Eksempel: 2006-12-31T23:59:00.000+01:00",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "oprettet": {
+            "_type": "timestamp with time zone",
+            "_full_type": "timestamp with time zone",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 8,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 70,
+            "desc": "Systemtid for objektets oprettelse. Eksempel: 2006-12-31T23:59:00.000+01:00",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "cvr_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 10000001,
+                    "alias": "supercykelstisekretariatet"
+                },
+                {
+                    "value": 10000002,
+                    "alias": "Tommeruppernes Lokalr\u00e5d"
+                },
+                {
+                    "value": 10000003,
+                    "alias": "geoinfovejle"
+                },
+                {
+                    "value": 10000004,
+                    "alias": "sporapp"
+                },
+                {
+                    "value": 10000005,
+                    "alias": "undervisning"
+                },
+                {
+                    "value": 10000006,
+                    "alias": "GeoInfoSonderborg"
+                },
+                {
+                    "value": 10000007,
+                    "alias": "Kyst Til Kyst"
+                },
+                {
+                    "value": 10000008,
+                    "alias": "Naturpark Lilleb\u00e6lt"
+                },
+                {
+                    "value": 10000009,
+                    "alias": "itu_anastassia"
+                },
+                {
+                    "value": 10000010,
+                    "alias": "CT_marcoberends"
+                },
+                {
+                    "value": 10000011,
+                    "alias": "Havmilj\u00f8vogterne"
+                },
+                {
+                    "value": 10000012,
+                    "alias": "Konge\u00e5sti"
+                },
+                {
+                    "value": 10000014,
+                    "alias": "Slagelse Brand og Redning"
+                },
+                {
+                    "value": 10000015,
+                    "alias": "Mona Jepsen"
+                },
+                {
+                    "value": 10294819,
+                    "alias": "Konkurrence- og Forbrugerstyrelsen"
+                },
+                {
+                    "value": 11259979,
+                    "alias": "Frederiksberg Kommune"
+                },
+                {
+                    "value": 11715311,
+                    "alias": "Lyngby-Taarb\u00e6k Kommune"
+                },
+                {
+                    "value": 11931316,
+                    "alias": "Ish\u00f8j Kommune"
+                },
+                {
+                    "value": 12881517,
+                    "alias": "Drag\u00f8r Kommune"
+                },
+                {
+                    "value": 15524286,
+                    "alias": "geoinfo"
+                },
+                {
+                    "value": 16287180,
+                    "alias": "Forsvarsministeriets Ejendomsstyrelse"
+                },
+                {
+                    "value": 17156616,
+                    "alias": "Dansk e-Mobilitet"
+                },
+                {
+                    "value": 17579339,
+                    "alias": "VisitAarhus"
+                },
+                {
+                    "value": 18282690,
+                    "alias": "Destination Fyn"
+                },
+                {
+                    "value": 18957981,
+                    "alias": "Ringsted Kommune"
+                },
+                {
+                    "value": 19438414,
+                    "alias": "Gentofte Kommune"
+                },
+                {
+                    "value": 19501817,
+                    "alias": "H\u00f8je-Taastrup Kommune"
+                },
+                {
+                    "value": 19583910,
+                    "alias": "Vallensb\u00e6k Kommune"
+                },
+                {
+                    "value": 20014784,
+                    "alias": "Geopartner Landinspekt\u00f8rer A\/S"
+                },
+                {
+                    "value": 20310413,
+                    "alias": "T\u00e5rnby Kommune"
+                },
+                {
+                    "value": 23717382,
+                    "alias": "H\u00e6rvejen"
+                },
+                {
+                    "value": 23795515,
+                    "alias": "Sams\u00f8 Kommune"
+                },
+                {
+                    "value": 24208257,
+                    "alias": "Mejeriet"
+                },
+                {
+                    "value": 25118359,
+                    "alias": "Norlys"
+                },
+                {
+                    "value": 25775635,
+                    "alias": "Christians\u00f8"
+                },
+                {
+                    "value": 25798376,
+                    "alias": "Milj\u00f8styrelsen"
+                },
+                {
+                    "value": 26696348,
+                    "alias": "Bornholms Regionskommune"
+                },
+                {
+                    "value": 27782515,
+                    "alias": "Idr\u00e6ttens Analyseinstitut"
+                },
+                {
+                    "value": 28297947,
+                    "alias": "EWII"
+                },
+                {
+                    "value": 28326858,
+                    "alias": "Nordsj\u00e6llands Brandv\u00e6sen"
+                },
+                {
+                    "value": 28856075,
+                    "alias": "\u00c6r\u00f8 Kommune"
+                },
+                {
+                    "value": 29188327,
+                    "alias": "Fures\u00f8 Kommune"
+                },
+                {
+                    "value": 29188335,
+                    "alias": "Fredensborg Kommune"
+                },
+                {
+                    "value": 29188378,
+                    "alias": "Rudersdal Kommune"
+                },
+                {
+                    "value": 29188386,
+                    "alias": "Egedal Kommune"
+                },
+                {
+                    "value": 29188416,
+                    "alias": "Halsn\u00e6s Kommune"
+                },
+                {
+                    "value": 29188440,
+                    "alias": "Gribskov Kommune"
+                },
+                {
+                    "value": 29188459,
+                    "alias": "Odsherred Kommune"
+                },
+                {
+                    "value": 29188475,
+                    "alias": "Faxe Kommune"
+                },
+                {
+                    "value": 29188505,
+                    "alias": "Slagelse Kommune"
+                },
+                {
+                    "value": 29188548,
+                    "alias": "Lejre Kommune"
+                },
+                {
+                    "value": 29188572,
+                    "alias": "Lolland Kommune"
+                },
+                {
+                    "value": 29188599,
+                    "alias": "Guldborgsund Kommune"
+                },
+                {
+                    "value": 29188645,
+                    "alias": "Faaborg-Midtfyn Kommune"
+                },
+                {
+                    "value": 29188947,
+                    "alias": "Nordfyns Kommune"
+                },
+                {
+                    "value": 29188955,
+                    "alias": "Langeland Kommune"
+                },
+                {
+                    "value": 29189129,
+                    "alias": "Frederikssund Kommune"
+                },
+                {
+                    "value": 29189366,
+                    "alias": "Hiller\u00f8d Kommune"
+                },
+                {
+                    "value": 29189374,
+                    "alias": "K\u00f8ge Kommune"
+                },
+                {
+                    "value": 29189382,
+                    "alias": "Hj\u00f8rring Kommune"
+                },
+                {
+                    "value": 29189404,
+                    "alias": "Roskilde Kommune"
+                },
+                {
+                    "value": 29189420,
+                    "alias": "Aalborg Kommune"
+                },
+                {
+                    "value": 29189439,
+                    "alias": "Jammerbugt Kommune"
+                },
+                {
+                    "value": 29189447,
+                    "alias": "Holb\u00e6k Kommune"
+                },
+                {
+                    "value": 29189455,
+                    "alias": "Mariagerfjord Kommune"
+                },
+                {
+                    "value": 29189463,
+                    "alias": "Rebild Kommune"
+                },
+                {
+                    "value": 29189471,
+                    "alias": "Vesthimmerlands Kommune"
+                },
+                {
+                    "value": 29189498,
+                    "alias": "Frederikshavn Kommune"
+                },
+                {
+                    "value": 29189501,
+                    "alias": "Br\u00f8nderslev Kommune"
+                },
+                {
+                    "value": 29189560,
+                    "alias": "Thisted Kommune"
+                },
+                {
+                    "value": 29189579,
+                    "alias": "Skive Kommune"
+                },
+                {
+                    "value": 29189587,
+                    "alias": "Hedensted Kommune"
+                },
+                {
+                    "value": 29189595,
+                    "alias": "Kalundborg Kommune"
+                },
+                {
+                    "value": 29189609,
+                    "alias": "Ringk\u00f8bing-Skjern Kommune"
+                },
+                {
+                    "value": 29189617,
+                    "alias": "Ikast-Brande Kommune"
+                },
+                {
+                    "value": 29189625,
+                    "alias": "N\u00e6stved Kommune"
+                },
+                {
+                    "value": 29189633,
+                    "alias": "Skanderborg Kommune"
+                },
+                {
+                    "value": 29189641,
+                    "alias": "Silkeborg Kommune"
+                },
+                {
+                    "value": 29189668,
+                    "alias": "Randers Kommune"
+                },
+                {
+                    "value": 29189676,
+                    "alias": "Vordingborg Kommune"
+                },
+                {
+                    "value": 29189684,
+                    "alias": "Middelfart Kommune"
+                },
+                {
+                    "value": 29189692,
+                    "alias": "Assens Kommune"
+                },
+                {
+                    "value": 29189706,
+                    "alias": "Kerteminde Kommune"
+                },
+                {
+                    "value": 29189714,
+                    "alias": "Favrskov Kommune"
+                },
+                {
+                    "value": 29189722,
+                    "alias": "Nyborg Kommune"
+                },
+                {
+                    "value": 29189730,
+                    "alias": "Svendborg Kommune"
+                },
+                {
+                    "value": 29189757,
+                    "alias": "Haderslev Kommune"
+                },
+                {
+                    "value": 29189765,
+                    "alias": "Billund Kommune"
+                },
+                {
+                    "value": 29189773,
+                    "alias": "S\u00f8nderborg Kommune"
+                },
+                {
+                    "value": 29189781,
+                    "alias": "T\u00f8nder Kommune"
+                },
+                {
+                    "value": 29189803,
+                    "alias": "Esbjerg Kommune"
+                },
+                {
+                    "value": 29189811,
+                    "alias": "Varde Kommune"
+                },
+                {
+                    "value": 29189838,
+                    "alias": "Vejen Kommune"
+                },
+                {
+                    "value": 29189846,
+                    "alias": "Viborg Kommune"
+                },
+                {
+                    "value": 29189854,
+                    "alias": "Aabenraa Kommune"
+                },
+                {
+                    "value": 29189889,
+                    "alias": "Horsens Kommune"
+                },
+                {
+                    "value": 29189897,
+                    "alias": "Kolding Kommune"
+                },
+                {
+                    "value": 29189900,
+                    "alias": "Vejle Kommune"
+                },
+                {
+                    "value": 29189919,
+                    "alias": "Herning Kommune"
+                },
+                {
+                    "value": 29189927,
+                    "alias": "Holstebro Kommune"
+                },
+                {
+                    "value": 29189935,
+                    "alias": "Lemvig Kommune"
+                },
+                {
+                    "value": 29189951,
+                    "alias": "Struer Kommune"
+                },
+                {
+                    "value": 29189978,
+                    "alias": "Syddjurs Kommune"
+                },
+                {
+                    "value": 29189986,
+                    "alias": "Norddjurs Kommune"
+                },
+                {
+                    "value": 29189994,
+                    "alias": "Sor\u00f8 Kommune"
+                },
+                {
+                    "value": 29208654,
+                    "alias": "Stevns Kommune"
+                },
+                {
+                    "value": 31210917,
+                    "alias": "Fan\u00f8 Kommune"
+                },
+                {
+                    "value": 31351901,
+                    "alias": "Spor"
+                },
+                {
+                    "value": 32264328,
+                    "alias": "Odder Kommune"
+                },
+                {
+                    "value": 32468349,
+                    "alias": "CLEVER A\/S"
+                },
+                {
+                    "value": 33157274,
+                    "alias": "Naturstyrelsen"
+                },
+                {
+                    "value": 33284114,
+                    "alias": "Styrelsen for Dataforsyning og Effektivisering"
+                },
+                {
+                    "value": 34009570,
+                    "alias": "Beredskab & Sikkerhed"
+                },
+                {
+                    "value": 34206228,
+                    "alias": "Erhvervshus Fyn P\/S"
+                },
+                {
+                    "value": 34772355,
+                    "alias": "N\u00f8rre Snede Lokalr\u00e5d"
+                },
+                {
+                    "value": 34897034,
+                    "alias": "Destination Sj\u00e6lland A\/S"
+                },
+                {
+                    "value": 35147268,
+                    "alias": "Nationalpark Mols Bjerge"
+                },
+                {
+                    "value": 35209115,
+                    "alias": "Odense Kommune"
+                },
+                {
+                    "value": 35379193,
+                    "alias": "MapCentia"
+                },
+                {
+                    "value": 35432795,
+                    "alias": "Sydvestjysk Brandv\u00e6sen"
+                },
+                {
+                    "value": 35434399,
+                    "alias": "Midt- og Sydsj\u00e6llands Brand & Redning"
+                },
+                {
+                    "value": 35438718,
+                    "alias": "Brand & Redning S\u00f8nderjylland"
+                },
+                {
+                    "value": 35439862,
+                    "alias": "Syd\u00f8stjyllands Brandv\u00e6sen"
+                },
+                {
+                    "value": 35440178,
+                    "alias": "Hovedstadens Beredskab"
+                },
+                {
+                    "value": 36146702,
+                    "alias": "Dansk Cykelturisme"
+                },
+                {
+                    "value": 36471271,
+                    "alias": "DKNT"
+                },
+                {
+                    "value": 36920483,
+                    "alias": "Friluftsguiden"
+                },
+                {
+                    "value": 36957379,
+                    "alias": "Urban Creators ApS"
+                },
+                {
+                    "value": 36986719,
+                    "alias": "Geopark Odsherred"
+                },
+                {
+                    "value": 37121851,
+                    "alias": "Blaffernationen"
+                },
+                {
+                    "value": 37137502,
+                    "alias": "Midtjysk Brand & Redning"
+                },
+                {
+                    "value": 37164712,
+                    "alias": "\u00d8stjyllands Brandv\u00e6sen"
+                },
+                {
+                    "value": 37176478,
+                    "alias": "Nationalparkfond Skjoldungernes Land"
+                },
+                {
+                    "value": 37197580,
+                    "alias": "Vestsj\u00e6llands Brandv\u00e6sen"
+                },
+                {
+                    "value": 37207969,
+                    "alias": "Brand & Redning Midtvest"
+                },
+                {
+                    "value": 37242985,
+                    "alias": "TrekantBrand"
+                },
+                {
+                    "value": 37265209,
+                    "alias": "Beredskab Fyn"
+                },
+                {
+                    "value": 37500186,
+                    "alias": "Nordiq Group A\/S"
+                },
+                {
+                    "value": 39170418,
+                    "alias": "OK A.M.B.A."
+                },
+                {
+                    "value": 40220321,
+                    "alias": "Herslev Bylaug"
+                },
+                {
+                    "value": 40632301,
+                    "alias": "Beredskab 4K"
+                },
+                {
+                    "value": 40657339,
+                    "alias": "Spirii"
+                },
+                {
+                    "value": 41241985,
+                    "alias": "Geopark Vestjylland"
+                },
+                {
+                    "value": 41333014,
+                    "alias": "Mors\u00f8 Kommune"
+                },
+                {
+                    "value": 41575727,
+                    "alias": "SAMSIK"
+                },
+                {
+                    "value": 41668385,
+                    "alias": "Monta ApS"
+                },
+                {
+                    "value": 42309443,
+                    "alias": "qLER ApS"
+                },
+                {
+                    "value": 42885746,
+                    "alias": "E.ON"
+                },
+                {
+                    "value": 43324942,
+                    "alias": "Frie Fodspor ApS"
+                },
+                {
+                    "value": 43841343,
+                    "alias": "Torgius IT & Consulting ApS"
+                },
+                {
+                    "value": 44023911,
+                    "alias": "Greve Kommune"
+                },
+                {
+                    "value": 44999056,
+                    "alias": "Skoldahl Consulting I\/S"
+                },
+                {
+                    "value": 45973328,
+                    "alias": "L\u00e6s\u00f8 Kommune"
+                },
+                {
+                    "value": 48233511,
+                    "alias": "Sweco Danmark A\/S"
+                },
+                {
+                    "value": 55133018,
+                    "alias": "Aarhus Kommune"
+                },
+                {
+                    "value": 55606617,
+                    "alias": "Hvidovre Kommune"
+                },
+                {
+                    "value": 56230718,
+                    "alias": "Friluftsr\u00e5det"
+                },
+                {
+                    "value": 58271713,
+                    "alias": "Ballerup Kommune"
+                },
+                {
+                    "value": 60183112,
+                    "alias": "Aller\u00f8d Kommune"
+                },
+                {
+                    "value": 62547413,
+                    "alias": "kl"
+                },
+                {
+                    "value": 62761113,
+                    "alias": "Gladsaxe Kommune"
+                },
+                {
+                    "value": 63640719,
+                    "alias": "Herlev Kommune"
+                },
+                {
+                    "value": 64502018,
+                    "alias": "Helsing\u00f8r Kommune"
+                },
+                {
+                    "value": 64942212,
+                    "alias": "K\u00f8benhavns Kommune"
+                },
+                {
+                    "value": 65113015,
+                    "alias": "Br\u00f8ndby Kommune"
+                },
+                {
+                    "value": 65120119,
+                    "alias": "Glostrup Kommune"
+                },
+                {
+                    "value": 65307316,
+                    "alias": "R\u00f8dovre Kommune"
+                },
+                {
+                    "value": 65471353,
+                    "alias": "Hejls Multihus"
+                },
+                {
+                    "value": 66137112,
+                    "alias": "Albertslund Kommune"
+                },
+                {
+                    "value": 68534917,
+                    "alias": "Solr\u00f8d Kommune"
+                },
+                {
+                    "value": 69116418,
+                    "alias": "Fredericia Kommune"
+                },
+                {
+                    "value": 70960516,
+                    "alias": "H\u00f8rsholm Kommune"
+                },
+                {
+                    "value": 99999999,
+                    "alias": "Nan"
+                },
+                {
+                    "value": 100000113,
+                    "alias": "Helsing\u00f8r Kommunes Beredskab"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 80,
+            "desc": "CVR-kode p\u00e5 ansvarlig myndighed. Eksempel: 29189641",
+            "properties": {
+                "_rel": "fkg.d_basis_ansvarlig_myndighed",
+                "_value": "cvr_kode",
+                "_text": "cvr_navn",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "cvr_navn": {
+            "_type": "character varying",
+            "_full_type": "character varying(128)",
+            "_character_maximum_length": 128,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 512,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": true,
+            "sort_id": 90,
+            "desc": "CVR-navn p\u00e5 ansvarlig myndighed. Eksempel: Silkeborg Kommune",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "kommunekode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 100,
+            "desc": "3-cifret kommunenr. Eksempel: 740",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "bruger_id": {
+            "_type": "character varying",
+            "_full_type": "character varying(128)",
+            "_character_maximum_length": 128,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 512,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 110,
+            "desc": "Brugernavn ved opdatering. Eksempel: Silkeborg1234",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "oprindkode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 0,
+                    "alias": "Ikke udfyldt"
+                },
+                {
+                    "value": 1,
+                    "alias": "Ortofoto"
+                },
+                {
+                    "value": 2,
+                    "alias": "Matrikelkort"
+                },
+                {
+                    "value": 3,
+                    "alias": "Opm\u00e5ling"
+                },
+                {
+                    "value": 4,
+                    "alias": "FOT \/ Tekniske kort"
+                },
+                {
+                    "value": 5,
+                    "alias": "Modelberegning"
+                },
+                {
+                    "value": 6,
+                    "alias": "Tegning"
+                },
+                {
+                    "value": 7,
+                    "alias": "Felt-\/markbes\u00f8g"
+                },
+                {
+                    "value": 8,
+                    "alias": "Borgeranmeldelse"
+                },
+                {
+                    "value": 9,
+                    "alias": "Luftfoto (historiske 1944-1993)"
+                },
+                {
+                    "value": 10,
+                    "alias": "Skr\u00e5foto"
+                },
+                {
+                    "value": 11,
+                    "alias": "Andre foto"
+                },
+                {
+                    "value": 12,
+                    "alias": "3D"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 120,
+            "desc": "Kode for oprindelse for objekt. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_basis_oprindelse",
+                "_value": "oprindkode",
+                "_text": "oprindelse",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "oprindelse": {
+            "_type": "character varying",
+            "_full_type": "character varying(35)",
+            "_character_maximum_length": 35,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 140,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 130,
+            "desc": "Oprindelse for objekt. Eksempel: Ortofoto",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "statuskode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 0,
+                    "alias": "Ukendt"
+                },
+                {
+                    "value": 1,
+                    "alias": "Kladde"
+                },
+                {
+                    "value": 2,
+                    "alias": "Forslag"
+                },
+                {
+                    "value": 3,
+                    "alias": "G\u00e6ldende \/ Vedtaget"
+                },
+                {
+                    "value": 4,
+                    "alias": "Ikke g\u00e6ldende \/ Aflyst"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 140,
+            "desc": "Kode for g\u00e6ldende status. Eksempel: 3",
+            "properties": {
+                "_rel": "fkg.d_basis_status",
+                "_value": "statuskode",
+                "_text": "status",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "status": {
+            "_type": "character varying",
+            "_full_type": "character varying(30)",
+            "_character_maximum_length": 30,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 120,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 150,
+            "desc": "G\u00e6ldende status. Eksempel: G\u00e6ldende \/ Vedtaget",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "off_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "Synlig for alle"
+                },
+                {
+                    "value": 2,
+                    "alias": "Synlig for den ansvarlige myndighed"
+                },
+                {
+                    "value": 3,
+                    "alias": "Synlig for alle myndigheder, men ikke offentligheden"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 160,
+            "desc": "Kode for Tilg\u00e6ngelighed. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_basis_offentlig",
+                "_value": "off_kode",
+                "_text": "offentlig",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "offentlig": {
+            "_type": "character varying",
+            "_full_type": "character varying(60)",
+            "_character_maximum_length": 60,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 240,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 170,
+            "desc": "Tilg\u00e6ngelighed. Eksempel: Synlig for alle",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "noegle": {
+            "_type": "character varying",
+            "_full_type": "character varying(128)",
+            "_character_maximum_length": 128,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 512,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 180,
+            "desc": "Fremmed n\u00f8gle til objektet i en anden databasetabel. Eksempel: 12853468A",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "note": {
+            "_type": "character varying",
+            "_full_type": "character varying(254)",
+            "_character_maximum_length": 254,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1016,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 190,
+            "desc": "Bem\u00e6rkning. Eksempel: Smukfest plads nr. 2",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "ejer": {
+            "_type": "character varying",
+            "_full_type": "character varying(50)",
+            "_character_maximum_length": 50,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 200,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 200,
+            "desc": "Part, der er juridisk anerkendt som havende retten til at besidde, privilegiet til at bruge og evnen til at overf\u00f8re rettigheder eller privilegier forbundet med noget, som tilladt ved lov. Eksempel: ledningsejer",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "er_del_af": {
+            "_type": "character varying",
+            "_full_type": "character varying(150)",
+            "_character_maximum_length": 150,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 600,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 210,
+            "desc": "Relateret ressource, hvori den beskrevne ressource er fysisk eller logisk inkluderet. Eksempel: 978-3-16-148410-0",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "etableringstidspunkt": {
+            "_type": "character varying",
+            "_full_type": "character varying(50)",
+            "_character_maximum_length": 50,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 200,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 220,
+            "desc": "Tidsangivelse der angiver hvorn\u00e5r etablering er f\u00e6rdig. Eksempel: april 2020, f\u00f8r d. 1. juli 2023, juli 2023, 2024",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "klimatilpasningsfunktion_afledning": {
+            "_type": "boolean",
+            "_full_type": "boolean",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 230,
+            "desc": "Funktion, der leder noget v\u00e6k eller f\u00e5r det til at \u00e6ndre retning - er feltet ikke afkrydset betyder dette 'nej'. Eksempel: nej, ja",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "klimatilpasningsfunktion_fordampning": {
+            "_type": "boolean",
+            "_full_type": "boolean",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 240,
+            "desc": "Funktion, hvor overfladen\u00e6r h\u00e5ndtering af regnafstr\u00f8mningen fremmer recirkulering af vand til atmosf\u00e6ren - er feltet ikke afkrydset betyder dette 'nej'. Eksempel: nej, ja",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "klimatilpasningsfunktion_nedsivning": {
+            "_type": "boolean",
+            "_full_type": "boolean",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 250,
+            "desc": "Funktion, der tillader nedsivning af vand i jorden eller andet medie med henblik p\u00e5 forsinkelse eller rensning og bortskaffelse - er feltet ikke afkrydset betyder dette 'nej'. Eksempel: nej, ja",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "klimatilpasningsfunktion_regulering": {
+            "_type": "boolean",
+            "_full_type": "boolean",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 260,
+            "desc": "Funktion, hvor der kan ske en \u00e6ndring af str\u00f8mningen uden mulighed for opmagasinering af vand - er feltet ikke afkrydset betyder dette 'nej'. Eksempel: nej, ja",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "klimatilpasningsfunktion_rensning": {
+            "_type": "boolean",
+            "_full_type": "boolean",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 270,
+            "desc": "Funktion, der fjerner stoffer fra vandet - er feltet ikke afkrydset betyder dette 'nej'. Eksempel: nej, ja",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "klimatilpasningsfunktion_reservoir": {
+            "_type": "boolean",
+            "_full_type": "boolean",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 1,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 280,
+            "desc": "Funktion, hvor vand opbevares, tilbageholdes eller opmagasineres - er feltet ikke afkrydset betyder dette 'nej'. Eksempel: nej, ja",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "indtegningsmetode_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "forskudt"
+                },
+                {
+                    "value": 2,
+                    "alias": "n\u00f8jagtigt"
+                },
+                {
+                    "value": 3,
+                    "alias": "skematisk"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 290,
+            "desc": "M\u00e5de et objekts geometri repr\u00e6senteres p\u00e5, afh\u00e6ngig af form\u00e5let med en visualisering. Eksempel: 2",
+            "properties": {
+                "_rel": "fkg.d_basis_indtegningsmetode",
+                "_value": "indtegningsmetode_kode",
+                "_text": "indtegningsmetode",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "indtegningsmetode": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 300,
+            "desc": "M\u00e5de et objekts geometri repr\u00e6senteres p\u00e5, afh\u00e6ngig af form\u00e5let med en visualisering. Eksempel: n\u00f8jagtigt",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "noejagtighedsklasse_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "<= 0,25 m"
+                },
+                {
+                    "value": 2,
+                    "alias": "<= 0,50 m"
+                },
+                {
+                    "value": 3,
+                    "alias": "<= 1,00 m"
+                },
+                {
+                    "value": 4,
+                    "alias": "<= 2,00 m"
+                },
+                {
+                    "value": 5,
+                    "alias": "> 2,00 m"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 310,
+            "desc": "Kategori for n\u00f8jagtighed af angivelsen af et objekts placering i et koordinatreferencesystem. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_basis_noejagtighedsklasse",
+                "_value": "noejagtighedsklasse_kode",
+                "_text": "noejagtighedsklasse",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "noejagtighedsklasse": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 320,
+            "desc": "Kategori for n\u00f8jagtighed af angivelsen af et objekts placering i et koordinatreferencesystem. Eksempel: <= 0,25 m",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "medietype_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "spildevand"
+                },
+                {
+                    "value": 2,
+                    "alias": "regnvand"
+                },
+                {
+                    "value": 3,
+                    "alias": "f\u00e6llesvand"
+                },
+                {
+                    "value": 4,
+                    "alias": "dr\u00e6nvand"
+                },
+                {
+                    "value": 5,
+                    "alias": "perkolat"
+                },
+                {
+                    "value": 6,
+                    "alias": "industri procesvand"
+                },
+                {
+                    "value": 7,
+                    "alias": "vand uden rensekrav"
+                },
+                {
+                    "value": 8,
+                    "alias": "intet medie"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 330,
+            "desc": "Medie som l\u00f8ber i den afl\u00f8bsledning som komponenten er knyttet til. Eksempel: 2",
+            "properties": {
+                "_rel": "fkg.d_basis_medietype",
+                "_value": "medietype_kode",
+                "_text": "medietype",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "medietype": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 340,
+            "desc": "Medie som l\u00f8ber i den afl\u00f8bsledning som komponenten er knyttet til. Eksempel: regnvand",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "forsyningsart_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "afl\u00f8b"
+                },
+                {
+                    "value": 2,
+                    "alias": "el"
+                },
+                {
+                    "value": 3,
+                    "alias": "fjernvarme fjernk\u00f8lig"
+                },
+                {
+                    "value": 4,
+                    "alias": "gas"
+                },
+                {
+                    "value": 5,
+                    "alias": "olie"
+                },
+                {
+                    "value": 6,
+                    "alias": "telekommunikation"
+                },
+                {
+                    "value": 7,
+                    "alias": "vand"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 350,
+            "desc": "Type af forsyning, en komponent har til form\u00e5l at h\u00e5ndtere. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_basis_forsyningsart",
+                "_value": "forsyningsart_kode",
+                "_text": "forsyningsart",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "forsyningsart": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 360,
+            "desc": "Type af forsyning, en komponent har til form\u00e5l at h\u00e5ndtere. Eksempel: afl\u00f8b",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "fareklasse_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "ikke farlig"
+                },
+                {
+                    "value": 2,
+                    "alias": "farlig"
+                },
+                {
+                    "value": 3,
+                    "alias": "meget farlig"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 370,
+            "desc": "Kategori der angiver sikkerhedsrisiko for mennesker og\/eller milj\u00f8 ved skade p\u00e5 komponent. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_basis_fareklasse",
+                "_value": "fareklasse_kode",
+                "_text": "fareklasse",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "fareklasse": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 380,
+            "desc": "Kategori der angiver sikkerhedsrisiko for mennesker og\/eller milj\u00f8 ved skade p\u00e5 komponent. Eksempel: ikke farlig",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "sikkerhedshensyn": {
+            "_type": "character varying",
+            "_full_type": "character varying(500)",
+            "_character_maximum_length": 500,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 2000,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 390,
+            "desc": "Forholdsregler under gravearbejde i n\u00e6rheden af ledning",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "driftsstatus_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "under etablering"
+                },
+                {
+                    "value": 2,
+                    "alias": "i drift"
+                },
+                {
+                    "value": 3,
+                    "alias": "permanent ude af drift"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 400,
+            "desc": "Status i relation til drift. Eksempel: 2",
+            "properties": {
+                "_rel": "fkg.d_basis_driftsstatus",
+                "_value": "driftsstatus_kode",
+                "_text": "driftsstatus",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "driftsstatus": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 410,
+            "desc": "Status i relation til drift. Eksempel: i drift",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "ejerskabsforhold_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "ejet af anden ledningsejer"
+                },
+                {
+                    "value": 2,
+                    "alias": "ejer af udleverende ledningsejer"
+                },
+                {
+                    "value": 3,
+                    "alias": "uden ejer"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 420,
+            "desc": "Forhold vedr\u00f8rende ejendomsretten til komponenten. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_basis_ejerskabsforhold",
+                "_value": "ejerskabsforhold_kode",
+                "_text": "ejerskabsforhold",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "ejerskabsforhold": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 430,
+            "desc": "Forhold vedr\u00f8rende ejendomsretten til komponenten. Eksempel: ejet af anden ledningsejer",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "niveautype_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "under terr\u00e6n"
+                },
+                {
+                    "value": 2,
+                    "alias": "delvist under terr\u00e6n"
+                },
+                {
+                    "value": 3,
+                    "alias": "over terr\u00e6n"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 440,
+            "desc": "Placering i forhold til terr\u00e6nniveau. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_basis_niveautype",
+                "_value": "niveautype_kode",
+                "_text": "niveautype",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "niveautype": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 450,
+            "desc": "Placering i forhold til terr\u00e6nniveau. Eksempel: under terr\u00e6n",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "tvaersnitsform_kode": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": [
+                {
+                    "value": 1,
+                    "alias": "brilleformet"
+                },
+                {
+                    "value": 2,
+                    "alias": "cirkul\u00e6r"
+                },
+                {
+                    "value": 3,
+                    "alias": "kvadratisk"
+                },
+                {
+                    "value": 4,
+                    "alias": "rektangul\u00e6r"
+                },
+                {
+                    "value": 5,
+                    "alias": "sektorformet"
+                },
+                {
+                    "value": 6,
+                    "alias": "spidsbundet"
+                },
+                {
+                    "value": 7,
+                    "alias": "trapezformet"
+                },
+                {
+                    "value": 8,
+                    "alias": "trekantet"
+                },
+                {
+                    "value": 9,
+                    "alias": "tunnelformet"
+                },
+                {
+                    "value": 10,
+                    "alias": "\u00e6gformet"
+                },
+                {
+                    "value": 11,
+                    "alias": "\u00f8jestensprofil"
+                }
+            ],
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 460,
+            "desc": "Form af et objekt n\u00e5r det imagin\u00e6rt er gennemsk\u00e5ret p\u00e5 tv\u00e6rs. Eksempel: 1",
+            "properties": {
+                "_rel": "fkg.d_5012_tvaersnitsform",
+                "_value": "tvaersnitsform_kode",
+                "_text": "tvaersnitsform",
+                "_where": "aktiv=1"
+            },
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "tvaersnitsform": {
+            "_type": "character varying",
+            "_full_type": "character varying(55)",
+            "_character_maximum_length": 55,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 220,
+            "_restriction": null,
+            "_is_nullable": false,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 470,
+            "desc": "Form af et objekt n\u00e5r det imagin\u00e6rt er gennemsk\u00e5ret p\u00e5 tv\u00e6rs. Eksempel: brilleformet",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": true,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "udvendig_diameter": {
+            "_type": "numeric",
+            "_full_type": "numeric",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": null,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 480,
+            "desc": "Diameter af et objekt m\u00e5lt fra yderside til yderside",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "udvendig_bredde": {
+            "_type": "numeric",
+            "_full_type": "numeric",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": null,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 490,
+            "desc": "Bredde af et objekt m\u00e5lt fra yderside til yderside",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "udvendig_hoejde": {
+            "_type": "numeric",
+            "_full_type": "numeric",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": null,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 500,
+            "desc": "H\u00f8jde af et objekt m\u00e5lt fra yderside til yderside",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "haeldning": {
+            "_type": "numeric",
+            "_full_type": "numeric",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": null,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 510,
+            "desc": "Vinkel som en flade eller en linje danner i forhold til en anden, lodret eller vandret flade eller linje, angives i procent, angives i procent, angives i procent",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "beliggenhedskommune": {
+            "_type": "integer",
+            "_full_type": "integer",
+            "_character_maximum_length": null,
+            "_numeric_precision": 32,
+            "_numeric_scale": 0,
+            "_max_bytes": 4,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 520,
+            "desc": "Kommunenummer for den kommune, som facilitet er beliggende i. Kan hj\u00e6lpe med at filtre data ift. hvilke faciliteter der er i hvilke kommuner. Udfyldes automatisk hver nat ud fra en analyse mellem facilitetspunktet og DAGI-kommunegr\u00e6nse.",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "link": {
+            "_type": "character varying",
+            "_full_type": "character varying(1024)",
+            "_character_maximum_length": 1024,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": 4096,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 530,
+            "desc": "URL-link. Eksempel: http:\/\/www.link.dk\/123",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        },
+        "geometri": {
+            "_type": "geometry",
+            "_full_type": "geometry(MultiLineString,25832)",
+            "_character_maximum_length": null,
+            "_numeric_precision": null,
+            "_numeric_scale": null,
+            "_max_bytes": null,
+            "_restriction": null,
+            "_is_nullable": true,
+            "alias": "",
+            "queryable": false,
+            "sort_id": 1000,
+            "desc": "Geometrisk beskrivelse af objekt. Eksempel: For et punkt: 543.210,999 6.123.4",
+            "properties": null,
+            "mouseover": false,
+            "searchable": false,
+            "filter": false,
+            "not_exportable": false,
+            "autocomplete": false,
+            "conflict": false,
+            "link": false,
+            "ignore": false,
+            "image": false,
+            "content": null,
+            "link_prefix": null,
+            "link_suffix": null,
+            "template": null
+        }
+    }
+}
